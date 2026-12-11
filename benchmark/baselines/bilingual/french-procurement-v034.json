@@ -1,0 +1,2947 @@
+{
+  "summary": {
+    "cases": 4,
+    "case_matches": 4,
+    "completed_comparisons": 4,
+    "api_errors": 0,
+    "true_positives": 4,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "finding_precision": 1.0,
+    "finding_recall": 1.0,
+    "finding_f1": 1.0,
+    "mean_latency_ms": 29918.734798247897,
+    "field_exact_match": 0.9548387096774194,
+    "absent_field_accuracy": 1.0,
+    "field_checks": 192,
+    "finding_value_accuracy": 1.0,
+    "snapshot_reuses": 0,
+    "snapshot_creations": 12
+  },
+  "workspace": true,
+  "cases": [
+    {
+      "case": "fr01",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 33325.15295600024,
+      "error": null,
+      "result": {
+        "audit_id": 1,
+        "status": "review_required",
+        "findings": [],
+        "unverified": [],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "30",
+          "contract_days": "30.0",
+          "same_duration": true,
+          "sources": [
+            {
+              "document_id": 2,
+              "ocr_result_id": 2,
+              "filename": "fr01_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Paiement à 30 jours à compter de la réception de la facture."
+            },
+            {
+              "document_id": 1,
+              "ocr_result_id": 1,
+              "filename": "fr01_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Paiement à 30 jours à compter de la réception de la facture."
+            }
+          ]
+        },
+        "invoice_total": "2550.00",
+        "order_total": "2550.00",
+        "extractions": [
+          {
+            "document_id": 2,
+            "ocr_result_id": 2,
+            "filename": "fr01_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "FACTURE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Atelier de la Loire",
+                "value": "Atelier de la Loire"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F901",
+                "value": "BC-F901"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "Référence facture : FAC-F901",
+                "value": "FAC-F901"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 2 550,00 EUR",
+                "value": "2550.00"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+                "value": "30"
+              },
+              "payment_basis": {
+                "page": 1,
+                "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+                "value": "à compter de la réception de la facture"
+              },
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-901",
+                    "value": "RF-901"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Pompe hydraulique",
+                    "value": "Pompe hydraulique"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 2",
+                    "value": "2"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 1 250,50 EUR",
+                    "value": "1250.50"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-901\nDésignation : Pompe hydraulique\nQuantité : 2\nPrix unitaire HT : 1 250,50 EUR"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : AC-901",
+                    "value": "AC-901"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Joint renforcé",
+                    "value": "Joint renforcé"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 4",
+                    "value": "4"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 12,25 EUR",
+                    "value": "12.25"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : AC-901\nDésignation : Joint renforcé\nQuantité : 4\nPrix unitaire HT : 12,25 EUR"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 1,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T12:59:15.834599+00:00"
+          },
+          {
+            "document_id": 3,
+            "ocr_result_id": 3,
+            "filename": "fr01_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "BON DE COMMANDE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Atelier de la Loire",
+                "value": "Atelier de la Loire"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F901",
+                "value": "BC-F901"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 2 550,00 EUR",
+                "value": "2550.00"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-901",
+                    "value": "RF-901"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Pompe hydraulique",
+                    "value": "Pompe hydraulique"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 2",
+                    "value": "2"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 1 250,50 EUR",
+                    "value": "1250.50"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-901\nDésignation : Pompe hydraulique\nQuantité : 2\nPrix unitaire HT : 1 250,50 EUR"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : AC-901",
+                    "value": "AC-901"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Joint renforcé",
+                    "value": "Joint renforcé"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 4",
+                    "value": "4"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 12,25 EUR",
+                    "value": "12.25"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : AC-901\nDésignation : Joint renforcé\nQuantité : 4\nPrix unitaire HT : 12,25 EUR"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 2,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T12:59:26.929590+00:00"
+          },
+          {
+            "document_id": 1,
+            "ocr_result_id": 1,
+            "filename": "fr01_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "CONTRAT FOURNISSEUR"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Atelier de la Loire",
+                "value": "Atelier de la Loire"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F901",
+                "value": "BC-F901"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "Référence du contrat : CTR-F901",
+                "value": "CTR-F901"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+                "value": "30.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+                "value": "à compter de la réception de la facture"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Mode de règlement : virement bancaire.",
+                "value": "virement bancaire"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [
+              "agreement_reference: extracted explicit identifier directly from OCR page 2, line 3."
+            ],
+            "origin": "model",
+            "snapshot_id": 3,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T12:59:32.855669+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "fr01_order.pdf",
+          "field": "supplier",
+          "expected": "Atelier de la Loire",
+          "actual": "Atelier de la Loire",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "order_reference",
+          "expected": "BC-F901",
+          "actual": "BC-F901",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "net_total",
+          "expected": "2550.00",
+          "actual": "2550.00",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ac-901",
+            "rf-901"
+          ],
+          "actual": [
+            "ac-901",
+            "rf-901"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "RF-901.sku",
+          "expected": "RF-901",
+          "actual": "RF-901",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "RF-901.description",
+          "expected": "Pompe hydraulique",
+          "actual": "Pompe hydraulique",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "RF-901.quantity",
+          "expected": "2",
+          "actual": "2",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "RF-901.unit_price",
+          "expected": "1250.50",
+          "actual": "1250.50",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "AC-901.sku",
+          "expected": "AC-901",
+          "actual": "AC-901",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "AC-901.description",
+          "expected": "Joint renforcé",
+          "actual": "Joint renforcé",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "AC-901.quantity",
+          "expected": "4",
+          "actual": "4",
+          "correct": true
+        },
+        {
+          "document": "fr01_order.pdf",
+          "field": "AC-901.unit_price",
+          "expected": "12.25",
+          "actual": "12.25",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "supplier",
+          "expected": "Atelier de la Loire",
+          "actual": "Atelier de la Loire",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "order_reference",
+          "expected": "BC-F901",
+          "actual": "BC-F901",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "FAC-F901",
+          "actual": "FAC-F901",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "net_total",
+          "expected": "2550.00",
+          "actual": "2550.00",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "payment_days",
+          "expected": "30",
+          "actual": "30",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "payment_basis",
+          "expected": "réception de la facture",
+          "actual": "à compter de la réception de la facture",
+          "correct": false
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ac-901",
+            "rf-901"
+          ],
+          "actual": [
+            "ac-901",
+            "rf-901"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "RF-901.sku",
+          "expected": "RF-901",
+          "actual": "RF-901",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "RF-901.description",
+          "expected": "Pompe hydraulique",
+          "actual": "Pompe hydraulique",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "RF-901.quantity",
+          "expected": "2",
+          "actual": "2",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "RF-901.unit_price",
+          "expected": "1250.50",
+          "actual": "1250.50",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "AC-901.sku",
+          "expected": "AC-901",
+          "actual": "AC-901",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "AC-901.description",
+          "expected": "Joint renforcé",
+          "actual": "Joint renforcé",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "AC-901.quantity",
+          "expected": "4",
+          "actual": "4",
+          "correct": true
+        },
+        {
+          "document": "fr01_invoice.pdf",
+          "field": "AC-901.unit_price",
+          "expected": "12.25",
+          "actual": "12.25",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "supplier",
+          "expected": "Atelier de la Loire",
+          "actual": "Atelier de la Loire",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "order_reference",
+          "expected": "BC-F901",
+          "actual": "BC-F901",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "CTR-F901",
+          "actual": "CTR-F901",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "payment_days",
+          "expected": "30",
+          "actual": "30.0",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "payment_basis",
+          "expected": "réception de la facture",
+          "actual": "à compter de la réception de la facture",
+          "correct": false
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "payment_method",
+          "expected": "virement bancaire",
+          "actual": "virement bancaire",
+          "correct": true
+        },
+        {
+          "document": "fr01_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": []
+    },
+    {
+      "case": "fr02",
+      "expected": [
+        {
+          "kind": "quantity_mismatch",
+          "sku": "rf-902"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "quantity_mismatch",
+          "sku": "rf-902"
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 30284.636958000192,
+      "error": null,
+      "result": {
+        "audit_id": 2,
+        "status": "review_required",
+        "findings": [
+          {
+            "kind": "quantity_mismatch",
+            "sku": "rf-902",
+            "actual": "5",
+            "expected": "4",
+            "sources": [
+              {
+                "document_id": 5,
+                "ocr_result_id": 5,
+                "filename": "fr02_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 5\nPrix unitaire HT : 128,40 EUR"
+              },
+              {
+                "document_id": 6,
+                "ocr_result_id": 6,
+                "filename": "fr02_order.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 4\nPrix unitaire HT : 128,40 EUR"
+              }
+            ]
+          }
+        ],
+        "unverified": [],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "45",
+          "contract_days": "45.0",
+          "same_duration": true,
+          "sources": [
+            {
+              "document_id": 5,
+              "ocr_result_id": 5,
+              "filename": "fr02_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Paiement à 45 jours à compter de la réception de la facture."
+            },
+            {
+              "document_id": 4,
+              "ocr_result_id": 4,
+              "filename": "fr02_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Paiement à 45 jours à compter de la réception de la facture."
+            }
+          ]
+        },
+        "invoice_total": "944.00",
+        "order_total": "815.60",
+        "extractions": [
+          {
+            "document_id": 5,
+            "ocr_result_id": 5,
+            "filename": "fr02_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "FACTURE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Ateliers de Loire Services",
+                "value": "Ateliers de Loire Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F902",
+                "value": "BC-F902"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "N° de facture : FAC-F902",
+                "value": "FAC-F902"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 944,00 EUR",
+                "value": "944.00"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+                "value": "45"
+              },
+              "payment_basis": {
+                "page": 1,
+                "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+                "value": "à compter de la réception de la facture"
+              },
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-902",
+                    "value": "RF-902"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Capteur de pression",
+                    "value": "Capteur de pression"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 5",
+                    "value": "5"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 128,40 EUR",
+                    "value": "128.40"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 5\nPrix unitaire HT : 128,40 EUR"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : AC-902",
+                    "value": "AC-902"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Câble blindé",
+                    "value": "Câble blindé"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 4",
+                    "value": "4"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 75,50 EUR",
+                    "value": "75.50"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : AC-902\nDésignation : Câble blindé\nQuantité : 4\nPrix unitaire HT : 75,50 EUR"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 4,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T12:59:46.140897+00:00"
+          },
+          {
+            "document_id": 6,
+            "ocr_result_id": 6,
+            "filename": "fr02_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "BON DE COMMANDE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Ateliers de Loire Services",
+                "value": "Ateliers de Loire Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F902",
+                "value": "BC-F902"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 815,60 EUR",
+                "value": "815.60"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-902",
+                    "value": "RF-902"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Capteur de pression",
+                    "value": "Capteur de pression"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 4",
+                    "value": "4"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 128,40 EUR",
+                    "value": "128.40"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 4\nPrix unitaire HT : 128,40 EUR"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : AC-902",
+                    "value": "AC-902"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Câble blindé",
+                    "value": "Câble blindé"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 4",
+                    "value": "4"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 75,50 EUR",
+                    "value": "75.50"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : AC-902\nDésignation : Câble blindé\nQuantité : 4\nPrix unitaire HT : 75,50 EUR"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 5,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T12:59:57.170861+00:00"
+          },
+          {
+            "document_id": 4,
+            "ocr_result_id": 4,
+            "filename": "fr02_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "CONTRAT FOURNISSEUR"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Ateliers de Loire Services",
+                "value": "Ateliers de Loire Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F902",
+                "value": "BC-F902"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "Réf. contrat : CTR-F902",
+                "value": "CTR-F902"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+                "value": "45.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+                "value": "à compter de la réception de la facture"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Mode de règlement : virement bancaire.",
+                "value": "virement bancaire"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [
+              "agreement_reference: extracted explicit identifier directly from OCR page 2, line 3."
+            ],
+            "origin": "model",
+            "snapshot_id": 6,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:00:03.141180+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "fr02_order.pdf",
+          "field": "supplier",
+          "expected": "Ateliers de Loire Services",
+          "actual": "Ateliers de Loire Services",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "order_reference",
+          "expected": "BC-F902",
+          "actual": "BC-F902",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "net_total",
+          "expected": "815.60",
+          "actual": "815.60",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ac-902",
+            "rf-902"
+          ],
+          "actual": [
+            "ac-902",
+            "rf-902"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "RF-902.sku",
+          "expected": "RF-902",
+          "actual": "RF-902",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "RF-902.description",
+          "expected": "Capteur de pression",
+          "actual": "Capteur de pression",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "RF-902.quantity",
+          "expected": "4",
+          "actual": "4",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "RF-902.unit_price",
+          "expected": "128.40",
+          "actual": "128.40",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "AC-902.sku",
+          "expected": "AC-902",
+          "actual": "AC-902",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "AC-902.description",
+          "expected": "Câble blindé",
+          "actual": "Câble blindé",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "AC-902.quantity",
+          "expected": "4",
+          "actual": "4",
+          "correct": true
+        },
+        {
+          "document": "fr02_order.pdf",
+          "field": "AC-902.unit_price",
+          "expected": "75.50",
+          "actual": "75.50",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "supplier",
+          "expected": "Ateliers de Loire Services",
+          "actual": "Ateliers de Loire Services",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "order_reference",
+          "expected": "BC-F902",
+          "actual": "BC-F902",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "FAC-F902",
+          "actual": "FAC-F902",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "net_total",
+          "expected": "944.00",
+          "actual": "944.00",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "payment_days",
+          "expected": "45",
+          "actual": "45",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "payment_basis",
+          "expected": "réception de la facture",
+          "actual": "à compter de la réception de la facture",
+          "correct": false
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ac-902",
+            "rf-902"
+          ],
+          "actual": [
+            "ac-902",
+            "rf-902"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "RF-902.sku",
+          "expected": "RF-902",
+          "actual": "RF-902",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "RF-902.description",
+          "expected": "Capteur de pression",
+          "actual": "Capteur de pression",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "RF-902.quantity",
+          "expected": "5",
+          "actual": "5",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "RF-902.unit_price",
+          "expected": "128.40",
+          "actual": "128.40",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "AC-902.sku",
+          "expected": "AC-902",
+          "actual": "AC-902",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "AC-902.description",
+          "expected": "Câble blindé",
+          "actual": "Câble blindé",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "AC-902.quantity",
+          "expected": "4",
+          "actual": "4",
+          "correct": true
+        },
+        {
+          "document": "fr02_invoice.pdf",
+          "field": "AC-902.unit_price",
+          "expected": "75.50",
+          "actual": "75.50",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "supplier",
+          "expected": "Ateliers de Loire Services",
+          "actual": "Ateliers de Loire Services",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "order_reference",
+          "expected": "BC-F902",
+          "actual": "BC-F902",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "CTR-F902",
+          "actual": "CTR-F902",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "payment_days",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "payment_basis",
+          "expected": "réception de la facture",
+          "actual": "à compter de la réception de la facture",
+          "correct": false
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "payment_method",
+          "expected": "virement bancaire",
+          "actual": "virement bancaire",
+          "correct": true
+        },
+        {
+          "document": "fr02_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": [
+        {
+          "expected": {
+            "kind": "quantity_mismatch",
+            "sku": "rf-902",
+            "actual": "5",
+            "expected": "4"
+          },
+          "actual": {
+            "kind": "quantity_mismatch",
+            "sku": "rf-902",
+            "actual": "5",
+            "expected": "4",
+            "sources": [
+              {
+                "document_id": 5,
+                "ocr_result_id": 5,
+                "filename": "fr02_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 5\nPrix unitaire HT : 128,40 EUR"
+              },
+              {
+                "document_id": 6,
+                "ocr_result_id": 6,
+                "filename": "fr02_order.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 4\nPrix unitaire HT : 128,40 EUR"
+              }
+            ]
+          },
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case": "fr03",
+      "expected": [
+        {
+          "kind": "payment_duration_mismatch",
+          "sku": null
+        },
+        {
+          "kind": "unit_price_mismatch",
+          "sku": "rf-903"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "payment_duration_mismatch",
+          "sku": null
+        },
+        {
+          "kind": "unit_price_mismatch",
+          "sku": "rf-903"
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 30211.089808995894,
+      "error": null,
+      "result": {
+        "audit_id": 3,
+        "status": "review_required",
+        "findings": [
+          {
+            "kind": "unit_price_mismatch",
+            "sku": "rf-903",
+            "actual": "995.75",
+            "expected": "980.25",
+            "sources": [
+              {
+                "document_id": 8,
+                "ocr_result_id": 8,
+                "filename": "fr03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 995,75 EUR"
+              },
+              {
+                "document_id": 9,
+                "ocr_result_id": 9,
+                "filename": "fr03_order.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 980,25 EUR"
+              }
+            ]
+          },
+          {
+            "kind": "payment_duration_mismatch",
+            "sku": null,
+            "actual": "30",
+            "expected": "45.0",
+            "sources": [
+              {
+                "document_id": 8,
+                "ocr_result_id": 8,
+                "filename": "fr03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Paiement à 30 jours à compter de la réception de la facture."
+              },
+              {
+                "document_id": 7,
+                "ocr_result_id": 7,
+                "filename": "fr03_contract.pdf",
+                "page_number": 2,
+                "excerpt": "Paiement à 45 jours à compter de la réception de la facture."
+              }
+            ]
+          }
+        ],
+        "unverified": [
+          "payment_start_event_unverified_or_different"
+        ],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "30",
+          "contract_days": "45.0",
+          "same_duration": false,
+          "sources": [
+            {
+              "document_id": 8,
+              "ocr_result_id": 8,
+              "filename": "fr03_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Paiement à 30 jours à compter de la réception de la facture."
+            },
+            {
+              "document_id": 7,
+              "ocr_result_id": 7,
+              "filename": "fr03_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Paiement à 45 jours à compter de la réception de la facture."
+            }
+          ]
+        },
+        "invoice_total": "3023.250",
+        "order_total": "2976.750",
+        "extractions": [
+          {
+            "document_id": 8,
+            "ocr_result_id": 8,
+            "filename": "fr03_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "FACTURE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Équipements Rhône",
+                "value": "Équipements Rhône"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F903",
+                "value": "BC-F903"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "Référence de la facture : FAC-F903",
+                "value": "FAC-F903"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 3 023,25 EUR",
+                "value": "3023.25"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+                "value": "30"
+              },
+              "payment_basis": {
+                "page": 1,
+                "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+                "value": "à compter de la réception de la facture."
+              },
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-903",
+                    "value": "RF-903"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Moteur électrique",
+                    "value": "Moteur électrique"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 3",
+                    "value": "3"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 995,75 EUR",
+                    "value": "995.75"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 995,75 EUR"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : AC-903",
+                    "value": "AC-903"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Profilé aluminium",
+                    "value": "Profilé aluminium"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 2,5",
+                    "value": "2.5"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 14,40 EUR",
+                    "value": "14.40"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : AC-903\nDésignation : Profilé aluminium\nQuantité : 2,5\nPrix unitaire HT : 14,40 EUR"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 7,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:00:16.463780+00:00"
+          },
+          {
+            "document_id": 9,
+            "ocr_result_id": 9,
+            "filename": "fr03_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "BON DE COMMANDE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Équipements Rhône",
+                "value": "Équipements Rhône"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F903",
+                "value": "BC-F903"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 2 976,75 EUR",
+                "value": "2976.75"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-903",
+                    "value": "RF-903"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Moteur électrique",
+                    "value": "Moteur électrique"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 3",
+                    "value": "3"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 980,25 EUR",
+                    "value": "980.25"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 980,25 EUR"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : AC-903",
+                    "value": "AC-903"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Profilé aluminium",
+                    "value": "Profilé aluminium"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 2,5",
+                    "value": "2.5"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 14,40 EUR",
+                    "value": "14.40"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : AC-903\nDésignation : Profilé aluminium\nQuantité : 2,5\nPrix unitaire HT : 14,40 EUR"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 8,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:00:27.444583+00:00"
+          },
+          {
+            "document_id": 7,
+            "ocr_result_id": 7,
+            "filename": "fr03_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "CONTRAT DE FOURNITURE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Équipements Rhône",
+                "value": "Équipements Rhône"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F903",
+                "value": "BC-F903"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "N° du contrat : CTR-F903",
+                "value": "CTR-F903"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Devise : EUR",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+                "value": "45.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+                "value": "à compter de la réception de la facture"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Mode de règlement : virement bancaire.",
+                "value": "virement bancaire"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [
+              "agreement_reference: extracted explicit identifier directly from OCR page 2, line 3."
+            ],
+            "origin": "model",
+            "snapshot_id": 9,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:00:33.353821+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "fr03_order.pdf",
+          "field": "supplier",
+          "expected": "Équipements Rhône",
+          "actual": "Équipements Rhône",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "order_reference",
+          "expected": "BC-F903",
+          "actual": "BC-F903",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "net_total",
+          "expected": "2976.750",
+          "actual": "2976.75",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ac-903",
+            "rf-903"
+          ],
+          "actual": [
+            "ac-903",
+            "rf-903"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "RF-903.sku",
+          "expected": "RF-903",
+          "actual": "RF-903",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "RF-903.description",
+          "expected": "Moteur électrique",
+          "actual": "Moteur électrique",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "RF-903.quantity",
+          "expected": "3",
+          "actual": "3",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "RF-903.unit_price",
+          "expected": "980.25",
+          "actual": "980.25",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "AC-903.sku",
+          "expected": "AC-903",
+          "actual": "AC-903",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "AC-903.description",
+          "expected": "Profilé aluminium",
+          "actual": "Profilé aluminium",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "AC-903.quantity",
+          "expected": "2.5",
+          "actual": "2.5",
+          "correct": true
+        },
+        {
+          "document": "fr03_order.pdf",
+          "field": "AC-903.unit_price",
+          "expected": "14.40",
+          "actual": "14.40",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "supplier",
+          "expected": "Équipements Rhône",
+          "actual": "Équipements Rhône",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "order_reference",
+          "expected": "BC-F903",
+          "actual": "BC-F903",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "FAC-F903",
+          "actual": "FAC-F903",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "net_total",
+          "expected": "3023.250",
+          "actual": "3023.25",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "payment_days",
+          "expected": "30",
+          "actual": "30",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "payment_basis",
+          "expected": "réception de la facture",
+          "actual": "à compter de la réception de la facture.",
+          "correct": false
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ac-903",
+            "rf-903"
+          ],
+          "actual": [
+            "ac-903",
+            "rf-903"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "RF-903.sku",
+          "expected": "RF-903",
+          "actual": "RF-903",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "RF-903.description",
+          "expected": "Moteur électrique",
+          "actual": "Moteur électrique",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "RF-903.quantity",
+          "expected": "3",
+          "actual": "3",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "RF-903.unit_price",
+          "expected": "995.75",
+          "actual": "995.75",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "AC-903.sku",
+          "expected": "AC-903",
+          "actual": "AC-903",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "AC-903.description",
+          "expected": "Profilé aluminium",
+          "actual": "Profilé aluminium",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "AC-903.quantity",
+          "expected": "2.5",
+          "actual": "2.5",
+          "correct": true
+        },
+        {
+          "document": "fr03_invoice.pdf",
+          "field": "AC-903.unit_price",
+          "expected": "14.40",
+          "actual": "14.40",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "supplier",
+          "expected": "Équipements Rhône",
+          "actual": "Équipements Rhône",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "order_reference",
+          "expected": "BC-F903",
+          "actual": "BC-F903",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "CTR-F903",
+          "actual": "CTR-F903",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "payment_days",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "payment_basis",
+          "expected": "réception de la facture",
+          "actual": "à compter de la réception de la facture",
+          "correct": false
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "payment_method",
+          "expected": "virement bancaire",
+          "actual": "virement bancaire",
+          "correct": true
+        },
+        {
+          "document": "fr03_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": [
+        {
+          "expected": {
+            "kind": "unit_price_mismatch",
+            "sku": "rf-903",
+            "actual": "995.75",
+            "expected": "980.25"
+          },
+          "actual": {
+            "kind": "unit_price_mismatch",
+            "sku": "rf-903",
+            "actual": "995.75",
+            "expected": "980.25",
+            "sources": [
+              {
+                "document_id": 8,
+                "ocr_result_id": 8,
+                "filename": "fr03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 995,75 EUR"
+              },
+              {
+                "document_id": 9,
+                "ocr_result_id": 9,
+                "filename": "fr03_order.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 980,25 EUR"
+              }
+            ]
+          },
+          "correct": true
+        },
+        {
+          "expected": {
+            "kind": "payment_duration_mismatch",
+            "sku": null,
+            "actual": "30",
+            "expected": "45"
+          },
+          "actual": {
+            "kind": "payment_duration_mismatch",
+            "sku": null,
+            "actual": "30",
+            "expected": "45.0",
+            "sources": [
+              {
+                "document_id": 8,
+                "ocr_result_id": 8,
+                "filename": "fr03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Paiement à 30 jours à compter de la réception de la facture."
+              },
+              {
+                "document_id": 7,
+                "ocr_result_id": 7,
+                "filename": "fr03_contract.pdf",
+                "page_number": 2,
+                "excerpt": "Paiement à 45 jours à compter de la réception de la facture."
+              }
+            ]
+          },
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case": "fr04",
+      "expected": [
+        {
+          "kind": "order_item_not_in_invoice",
+          "sku": "ac-904"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "order_item_not_in_invoice",
+          "sku": "ac-904"
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 25854.059469995263,
+      "error": null,
+      "result": {
+        "audit_id": 4,
+        "status": "review_required",
+        "findings": [
+          {
+            "kind": "order_item_not_in_invoice",
+            "sku": "ac-904",
+            "actual": null,
+            "expected": "ac-904",
+            "sources": [
+              {
+                "document_id": 12,
+                "ocr_result_id": 12,
+                "filename": "fr04_order.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : AC-904\nDésignation : Kit de fixation\nQuantité : 4\nPrix unitaire HT : 45,80 €"
+              }
+            ]
+          }
+        ],
+        "unverified": [
+          "payment_start_event_unverified_or_different"
+        ],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "60",
+          "contract_days": "60.0",
+          "same_duration": true,
+          "sources": [
+            {
+              "document_id": 11,
+              "ocr_result_id": 11,
+              "filename": "fr04_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Paiement à 60 jours."
+            },
+            {
+              "document_id": 10,
+              "ocr_result_id": 10,
+              "filename": "fr04_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Paiement à 60 jours à compter de la réception de la facture."
+            }
+          ]
+        },
+        "invoice_total": "1262.10",
+        "order_total": "1445.30",
+        "extractions": [
+          {
+            "document_id": 11,
+            "ocr_result_id": 11,
+            "filename": "fr04_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "FACTURE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Équipements Rhône Services",
+                "value": "Équipements Rhône Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F904",
+                "value": "BC-F904"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "Facture n° : FAC-F904",
+                "value": "FAC-F904"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : €",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 1 262,10 €",
+                "value": "1262.10"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Paiement à 60 jours.",
+                "value": "60"
+              },
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-904",
+                    "value": "RF-904"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Boîtier étanche",
+                    "value": "Boîtier étanche"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 6",
+                    "value": "6"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 210,35 €",
+                    "value": "210.35"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-904\nDésignation : Boîtier étanche\nQuantité : 6\nPrix unitaire HT : 210,35 €"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [
+              "Normalized explicit euro symbol to EUR."
+            ],
+            "origin": "model",
+            "snapshot_id": 10,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:00:42.090118+00:00"
+          },
+          {
+            "document_id": 12,
+            "ocr_result_id": 12,
+            "filename": "fr04_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "BON DE COMMANDE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Équipements Rhône Services",
+                "value": "Équipements Rhône Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F904",
+                "value": "BC-F904"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Devise : €",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Total HT : 1 445,30 €",
+                "value": "1445.30"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : RF-904",
+                    "value": "RF-904"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Boîtier étanche",
+                    "value": "Boîtier étanche"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 6",
+                    "value": "6"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 210,35 €",
+                    "value": "210.35"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : RF-904\nDésignation : Boîtier étanche\nQuantité : 6\nPrix unitaire HT : 210,35 €"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "Référence article : AC-904",
+                    "value": "AC-904"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Désignation : Kit de fixation",
+                    "value": "Kit de fixation"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantité : 4",
+                    "value": "4"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Prix unitaire HT : 45,80 €",
+                    "value": "45.80"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "Référence article : AC-904\nDésignation : Kit de fixation\nQuantité : 4\nPrix unitaire HT : 45,80 €"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [
+              "Normalized explicit euro symbol to EUR."
+            ],
+            "origin": "model",
+            "snapshot_id": 11,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:00:53.244330+00:00"
+          },
+          {
+            "document_id": 10,
+            "ocr_result_id": 10,
+            "filename": "fr04_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "CONTRAT FOURNISSEUR"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Fournisseur : Équipements Rhône Services",
+                "value": "Équipements Rhône Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Bon de commande : BC-F904",
+                "value": "BC-F904"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "Contrat n° : CTR-F904",
+                "value": "CTR-F904"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Devise : €",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Paiement à 60 jours à compter de la réception de la facture.",
+                "value": "60.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Paiement à 60 jours à compter de la réception de la facture.",
+                "value": "à compter de la réception de la facture"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Mode de règlement : virement bancaire.",
+                "value": "virement bancaire"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [
+              "agreement_reference: extracted explicit identifier directly from OCR page 2, line 3.",
+              "Normalized explicit euro symbol to EUR."
+            ],
+            "origin": "model",
+            "snapshot_id": 12,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:00:59.208297+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "fr04_order.pdf",
+          "field": "supplier",
+          "expected": "Équipements Rhône Services",
+          "actual": "Équipements Rhône Services",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "order_reference",
+          "expected": "BC-F904",
+          "actual": "BC-F904",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "net_total",
+          "expected": "1445.30",
+          "actual": "1445.30",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ac-904",
+            "rf-904"
+          ],
+          "actual": [
+            "ac-904",
+            "rf-904"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "RF-904.sku",
+          "expected": "RF-904",
+          "actual": "RF-904",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "RF-904.description",
+          "expected": "Boîtier étanche",
+          "actual": "Boîtier étanche",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "RF-904.quantity",
+          "expected": "6",
+          "actual": "6",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "RF-904.unit_price",
+          "expected": "210.35",
+          "actual": "210.35",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "AC-904.sku",
+          "expected": "AC-904",
+          "actual": "AC-904",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "AC-904.description",
+          "expected": "Kit de fixation",
+          "actual": "Kit de fixation",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "AC-904.quantity",
+          "expected": "4",
+          "actual": "4",
+          "correct": true
+        },
+        {
+          "document": "fr04_order.pdf",
+          "field": "AC-904.unit_price",
+          "expected": "45.80",
+          "actual": "45.80",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "supplier",
+          "expected": "Équipements Rhône Services",
+          "actual": "Équipements Rhône Services",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "order_reference",
+          "expected": "BC-F904",
+          "actual": "BC-F904",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "FAC-F904",
+          "actual": "FAC-F904",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "net_total",
+          "expected": "1262.10",
+          "actual": "1262.10",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "payment_days",
+          "expected": "60",
+          "actual": "60",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "rf-904"
+          ],
+          "actual": [
+            "rf-904"
+          ],
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "RF-904.sku",
+          "expected": "RF-904",
+          "actual": "RF-904",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "RF-904.description",
+          "expected": "Boîtier étanche",
+          "actual": "Boîtier étanche",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "RF-904.quantity",
+          "expected": "6",
+          "actual": "6",
+          "correct": true
+        },
+        {
+          "document": "fr04_invoice.pdf",
+          "field": "RF-904.unit_price",
+          "expected": "210.35",
+          "actual": "210.35",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "supplier",
+          "expected": "Équipements Rhône Services",
+          "actual": "Équipements Rhône Services",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "order_reference",
+          "expected": "BC-F904",
+          "actual": "BC-F904",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "CTR-F904",
+          "actual": "CTR-F904",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "payment_days",
+          "expected": "60",
+          "actual": "60.0",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "payment_basis",
+          "expected": "réception de la facture",
+          "actual": "à compter de la réception de la facture",
+          "correct": false
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "payment_method",
+          "expected": "virement bancaire",
+          "actual": "virement bancaire",
+          "correct": true
+        },
+        {
+          "document": "fr04_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": [
+        {
+          "expected": {
+            "kind": "order_item_not_in_invoice",
+            "sku": "ac-904",
+            "actual": null,
+            "expected": "ac-904"
+          },
+          "actual": {
+            "kind": "order_item_not_in_invoice",
+            "sku": "ac-904",
+            "actual": null,
+            "expected": "ac-904",
+            "sources": [
+              {
+                "document_id": 12,
+                "ocr_result_id": 12,
+                "filename": "fr04_order.pdf",
+                "page_number": 1,
+                "excerpt": "Référence article : AC-904\nDésignation : Kit de fixation\nQuantité : 4\nPrix unitaire HT : 45,80 €"
+              }
+            ]
+          },
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

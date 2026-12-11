@@ -1,0 +1,1183 @@
+{
+  "origin": "Curated structured facts from fictional benchmark documents and captured OCR excerpts; not live model predictions.",
+  "documents": [
+    {
+      "filename": "case01_contract.pdf",
+      "pages": {
+        "1": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+        "2": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2"
+      },
+      "data": {
+        "kind": "supplier_agreement",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "SUPPLIER AGREEMENT"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Aster Office",
+          "value": "Aster Office"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202601",
+          "value": "PO-202601"
+        },
+        "invoice_reference": null,
+        "agreement_reference": {
+          "page": 2,
+          "quote": "Agreement reference: AGR-202601",
+          "value": "AGR-202601"
+        },
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": null,
+        "payment_days": {
+          "page": 2,
+          "quote": "Payment is due within 30 days of invoice receipt.",
+          "value": "30"
+        },
+        "payment_basis": {
+          "page": 2,
+          "quote": "Payment is due within 30 days of invoice receipt.",
+          "value": "invoice receipt"
+        },
+        "payment_method": {
+          "page": 2,
+          "quote": "Payment method: bank transfer.",
+          "value": "bank transfer"
+        },
+        "items": []
+      }
+    },
+    {
+      "filename": "case01_invoice.pdf",
+      "pages": {
+        "1": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "invoice",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "INVOICE"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Aster Office",
+          "value": "Aster Office"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202601",
+          "value": "PO-202601"
+        },
+        "invoice_reference": {
+          "page": 1,
+          "quote": "Invoice reference: INV-202601",
+          "value": "INV-202601"
+        },
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": {
+          "page": 1,
+          "quote": "Payment due within 30 days.",
+          "value": "30"
+        },
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: AST-100",
+              "value": "AST-100"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Office chairs",
+              "value": "Office chairs"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case01_order.pdf",
+      "pages": {
+        "1": "PURCHASE ORDER\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "purchase_order",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "PURCHASE ORDER"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Aster Office",
+          "value": "Aster Office"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202601",
+          "value": "PO-202601"
+        },
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: AST-100",
+              "value": "AST-100"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Office chairs",
+              "value": "Office chairs"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case02_contract.pdf",
+      "pages": {
+        "1": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+        "2": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2"
+      },
+      "data": {
+        "kind": "supplier_agreement",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "SUPPLIER AGREEMENT"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Boreal Networks",
+          "value": "Boreal Networks"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202602",
+          "value": "PO-202602"
+        },
+        "invoice_reference": null,
+        "agreement_reference": {
+          "page": 2,
+          "quote": "Agreement reference: AGR-202602",
+          "value": "AGR-202602"
+        },
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": null,
+        "payment_days": {
+          "page": 2,
+          "quote": "Payment is due within 45 days of invoice receipt.",
+          "value": "45"
+        },
+        "payment_basis": {
+          "page": 2,
+          "quote": "Payment is due within 45 days of invoice receipt.",
+          "value": "invoice receipt"
+        },
+        "payment_method": {
+          "page": 2,
+          "quote": "Payment method: bank transfer.",
+          "value": "bank transfer"
+        },
+        "items": []
+      }
+    },
+    {
+      "filename": "case02_invoice.pdf",
+      "pages": {
+        "1": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "invoice",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "INVOICE"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Boreal Networks",
+          "value": "Boreal Networks"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202602",
+          "value": "PO-202602"
+        },
+        "invoice_reference": {
+          "page": 1,
+          "quote": "Invoice reference: INV-202602",
+          "value": "INV-202602"
+        },
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1240.00",
+          "value": "1240.00"
+        },
+        "payment_days": {
+          "page": 1,
+          "quote": "Payment due within 45 days.",
+          "value": "45"
+        },
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: BOR-200",
+              "value": "BOR-200"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Network switches",
+              "value": "Network switches"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 124.00",
+              "value": "124.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case02_order.pdf",
+      "pages": {
+        "1": "PURCHASE ORDER\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "purchase_order",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "PURCHASE ORDER"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Boreal Networks",
+          "value": "Boreal Networks"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202602",
+          "value": "PO-202602"
+        },
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: BOR-200",
+              "value": "BOR-200"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Network switches",
+              "value": "Network switches"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case03_contract.pdf",
+      "pages": {
+        "1": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+        "2": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2"
+      },
+      "data": {
+        "kind": "supplier_agreement",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "SUPPLIER AGREEMENT"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Cobalt Tools",
+          "value": "Cobalt Tools"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202603",
+          "value": "PO-202603"
+        },
+        "invoice_reference": null,
+        "agreement_reference": {
+          "page": 2,
+          "quote": "Agreement reference: AGR-202603",
+          "value": "AGR-202603"
+        },
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": null,
+        "payment_days": {
+          "page": 2,
+          "quote": "Payment is due within 60 days of invoice receipt.",
+          "value": "60"
+        },
+        "payment_basis": {
+          "page": 2,
+          "quote": "Payment is due within 60 days of invoice receipt.",
+          "value": "invoice receipt"
+        },
+        "payment_method": {
+          "page": 2,
+          "quote": "Payment method: bank transfer.",
+          "value": "bank transfer"
+        },
+        "items": []
+      }
+    },
+    {
+      "filename": "case03_invoice.pdf",
+      "pages": {
+        "1": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "invoice",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "INVOICE"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Cobalt Tools",
+          "value": "Cobalt Tools"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202603",
+          "value": "PO-202603"
+        },
+        "invoice_reference": {
+          "page": 1,
+          "quote": "Invoice reference: INV-202603",
+          "value": "INV-202603"
+        },
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1200.00",
+          "value": "1200.00"
+        },
+        "payment_days": {
+          "page": 1,
+          "quote": "Payment due within 60 days.",
+          "value": "60"
+        },
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: COB-300",
+              "value": "COB-300"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Torque wrenches",
+              "value": "Torque wrenches"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 12",
+              "value": "12"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case03_order.pdf",
+      "pages": {
+        "1": "PURCHASE ORDER\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "purchase_order",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "PURCHASE ORDER"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Cobalt Tools",
+          "value": "Cobalt Tools"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202603",
+          "value": "PO-202603"
+        },
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: COB-300",
+              "value": "COB-300"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Torque wrenches",
+              "value": "Torque wrenches"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: COB-300\nItem: Torque wrenches\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case04_contract.pdf",
+      "pages": {
+        "1": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+        "2": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2"
+      },
+      "data": {
+        "kind": "supplier_agreement",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "SUPPLIER AGREEMENT"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Delta Energy",
+          "value": "Delta Energy"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202604",
+          "value": "PO-202604"
+        },
+        "invoice_reference": null,
+        "agreement_reference": {
+          "page": 2,
+          "quote": "Agreement reference: AGR-202604",
+          "value": "AGR-202604"
+        },
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": null,
+        "payment_days": {
+          "page": 2,
+          "quote": "Payment is due within 20 days of invoice receipt.",
+          "value": "20"
+        },
+        "payment_basis": {
+          "page": 2,
+          "quote": "Payment is due within 20 days of invoice receipt.",
+          "value": "invoice receipt"
+        },
+        "payment_method": {
+          "page": 2,
+          "quote": "Payment method: bank transfer.",
+          "value": "bank transfer"
+        },
+        "items": []
+      }
+    },
+    {
+      "filename": "case04_invoice.pdf",
+      "pages": {
+        "1": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "invoice",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "INVOICE"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Delta Energy",
+          "value": "Delta Energy"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202604",
+          "value": "PO-202604"
+        },
+        "invoice_reference": {
+          "page": 1,
+          "quote": "Invoice reference: INV-202604",
+          "value": "INV-202604"
+        },
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1050.00",
+          "value": "1050.00"
+        },
+        "payment_days": {
+          "page": 1,
+          "quote": "Payment due within 20 days.",
+          "value": "20"
+        },
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: DEL-400",
+              "value": "DEL-400"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Power meters",
+              "value": "Power meters"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          },
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: DEL-EXTRA",
+              "value": "DEL-EXTRA"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Installation kit",
+              "value": "Installation kit"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 1",
+              "value": "1"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 50.00",
+              "value": "50.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case04_order.pdf",
+      "pages": {
+        "1": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "purchase_order",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "PURCHASE ORDER"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Delta Energy",
+          "value": "Delta Energy"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202604",
+          "value": "PO-202604"
+        },
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: DEL-400",
+              "value": "DEL-400"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Power meters",
+              "value": "Power meters"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case05_contract.pdf",
+      "pages": {
+        "1": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+        "2": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2"
+      },
+      "data": {
+        "kind": "supplier_agreement",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "SUPPLIER AGREEMENT"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Epsilon Lab",
+          "value": "Epsilon Lab"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202605",
+          "value": "PO-202605"
+        },
+        "invoice_reference": null,
+        "agreement_reference": {
+          "page": 2,
+          "quote": "Agreement reference: AGR-202605",
+          "value": "AGR-202605"
+        },
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": null,
+        "payment_days": {
+          "page": 2,
+          "quote": "Payment is due within 15 days of invoice receipt.",
+          "value": "15"
+        },
+        "payment_basis": {
+          "page": 2,
+          "quote": "Payment is due within 15 days of invoice receipt.",
+          "value": "invoice receipt"
+        },
+        "payment_method": {
+          "page": 2,
+          "quote": "Payment method: bank transfer.",
+          "value": "bank transfer"
+        },
+        "items": []
+      }
+    },
+    {
+      "filename": "case05_invoice.pdf",
+      "pages": {
+        "1": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "invoice",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "INVOICE"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Epsilon Lab",
+          "value": "Epsilon Lab"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202605",
+          "value": "PO-202605"
+        },
+        "invoice_reference": {
+          "page": 1,
+          "quote": "Invoice reference: INV-202605",
+          "value": "INV-202605"
+        },
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": {
+          "page": 1,
+          "quote": "Payment due within 10 days.",
+          "value": "10"
+        },
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: EPS-500",
+              "value": "EPS-500"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Safety sensors",
+              "value": "Safety sensors"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case05_order.pdf",
+      "pages": {
+        "1": "PURCHASE ORDER\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "purchase_order",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "PURCHASE ORDER"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Epsilon Lab",
+          "value": "Epsilon Lab"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202605",
+          "value": "PO-202605"
+        },
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: EPS-500",
+              "value": "EPS-500"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Safety sensors",
+              "value": "Safety sensors"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case06_contract.pdf",
+      "pages": {
+        "1": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+        "2": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2"
+      },
+      "data": {
+        "kind": "supplier_agreement",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "SUPPLIER AGREEMENT"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Fjord Systems",
+          "value": "Fjord Systems"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202606",
+          "value": "PO-202606"
+        },
+        "invoice_reference": null,
+        "agreement_reference": {
+          "page": 2,
+          "quote": "Agreement reference: AGR-202606",
+          "value": "AGR-202606"
+        },
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": null,
+        "payment_days": {
+          "page": 2,
+          "quote": "Payment is due within 90 days of invoice receipt.",
+          "value": "90"
+        },
+        "payment_basis": {
+          "page": 2,
+          "quote": "Payment is due within 90 days of invoice receipt.",
+          "value": "invoice receipt"
+        },
+        "payment_method": {
+          "page": 2,
+          "quote": "Payment method: bank transfer.",
+          "value": "bank transfer"
+        },
+        "items": []
+      }
+    },
+    {
+      "filename": "case06_invoice.pdf",
+      "pages": {
+        "1": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "invoice",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "INVOICE"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Fjord Systems",
+          "value": "Fjord Systems"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202606",
+          "value": "PO-202606"
+        },
+        "invoice_reference": {
+          "page": 1,
+          "quote": "Invoice reference: INV-202606",
+          "value": "INV-202606"
+        },
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 920.00",
+          "value": "920.00"
+        },
+        "payment_days": {
+          "page": 1,
+          "quote": "Payment due within 90 days.",
+          "value": "90"
+        },
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: FJO-600",
+              "value": "FJO-600"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Cable assemblies",
+              "value": "Cable assemblies"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 8",
+              "value": "8"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 115.00",
+              "value": "115.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "filename": "case06_order.pdf",
+      "pages": {
+        "1": "PURCHASE ORDER\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1"
+      },
+      "data": {
+        "kind": "purchase_order",
+        "kind_evidence": {
+          "page": 1,
+          "quote": "PURCHASE ORDER"
+        },
+        "supplier": {
+          "page": 1,
+          "quote": "Supplier: Fjord Systems",
+          "value": "Fjord Systems"
+        },
+        "order_reference": {
+          "page": 1,
+          "quote": "Purchase order: PO-202606",
+          "value": "PO-202606"
+        },
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "currency": {
+          "page": 1,
+          "quote": "Currency: EUR",
+          "value": "EUR"
+        },
+        "net_total": {
+          "page": 1,
+          "quote": "Net total: EUR 1000.00",
+          "value": "1000.00"
+        },
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": {
+              "page": 1,
+              "quote": "SKU: FJO-600",
+              "value": "FJO-600"
+            },
+            "description": {
+              "page": 1,
+              "quote": "Item: Cable assemblies",
+              "value": "Cable assemblies"
+            },
+            "quantity": {
+              "page": 1,
+              "quote": "Quantity: 10",
+              "value": "10"
+            },
+            "unit_price": {
+              "page": 1,
+              "quote": "Unit price: EUR 100.00",
+              "value": "100.00"
+            },
+            "evidence": {
+              "page": 1,
+              "quote": "SKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

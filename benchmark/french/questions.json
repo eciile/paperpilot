@@ -1,0 +1,594 @@
+[
+  {
+    "id": "fr001",
+    "pair_id": "fr01-contract_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Atelier de la Loire ?",
+    "expected_answer": "30",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr002",
+    "pair_id": "fr01-contract_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Atelier de la Loire?",
+    "expected_answer": "30",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr003",
+    "pair_id": "fr01-invoice_total",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture FAC-F901 ?",
+    "expected_answer": "2550.00",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr01_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr004",
+    "pair_id": "fr01-invoice_total",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the net total of invoice FAC-F901, excluding tax?",
+    "expected_answer": "2550.00",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr01_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr005",
+    "pair_id": "fr01-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quelle quantité de RF-901 a été commandée sur le bon de commande BC-F901 ?",
+    "expected_answer": "2",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr01_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr006",
+    "pair_id": "fr01-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What quantity of RF-901 was ordered on purchase order BC-F901?",
+    "expected_answer": "2",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr01_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr007",
+    "pair_id": "fr01-compare_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Atelier de la Loire.",
+    "expected_answer": "Facture : 30 jours ; contrat : 30 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr01_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr008",
+    "pair_id": "fr01-compare_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Atelier de la Loire.",
+    "expected_answer": "Invoice: 30 days; agreement: 30 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr01_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr009",
+    "pair_id": "fr01-unanswerable",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Atelier de la Loire ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "fr010",
+    "pair_id": "fr01-unanswerable",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the bank account number for Atelier de la Loire?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "fr011",
+    "pair_id": "fr02-contract_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Ateliers de Loire Services ?",
+    "expected_answer": "45",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr012",
+    "pair_id": "fr02-contract_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Ateliers de Loire Services?",
+    "expected_answer": "45",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr013",
+    "pair_id": "fr02-invoice_total",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture FAC-F902 ?",
+    "expected_answer": "944.00",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr02_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr014",
+    "pair_id": "fr02-invoice_total",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the net total of invoice FAC-F902, excluding tax?",
+    "expected_answer": "944.00",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr02_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr015",
+    "pair_id": "fr02-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quelle quantité de RF-902 a été commandée sur le bon de commande BC-F902 ?",
+    "expected_answer": "4",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr02_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr016",
+    "pair_id": "fr02-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What quantity of RF-902 was ordered on purchase order BC-F902?",
+    "expected_answer": "4",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr02_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr017",
+    "pair_id": "fr02-compare_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Ateliers de Loire Services.",
+    "expected_answer": "Facture : 45 jours ; contrat : 45 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr02_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr018",
+    "pair_id": "fr02-compare_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Ateliers de Loire Services.",
+    "expected_answer": "Invoice: 45 days; agreement: 45 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr02_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr019",
+    "pair_id": "fr02-unanswerable",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Ateliers de Loire Services ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "fr020",
+    "pair_id": "fr02-unanswerable",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the bank account number for Ateliers de Loire Services?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "fr021",
+    "pair_id": "fr03-contract_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Équipements Rhône ?",
+    "expected_answer": "45",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr022",
+    "pair_id": "fr03-contract_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Équipements Rhône?",
+    "expected_answer": "45",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr023",
+    "pair_id": "fr03-invoice_total",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture FAC-F903 ?",
+    "expected_answer": "3023.250",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr03_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr024",
+    "pair_id": "fr03-invoice_total",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the net total of invoice FAC-F903, excluding tax?",
+    "expected_answer": "3023.250",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr03_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr025",
+    "pair_id": "fr03-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quelle quantité de RF-903 a été commandée sur le bon de commande BC-F903 ?",
+    "expected_answer": "3",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr03_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr026",
+    "pair_id": "fr03-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What quantity of RF-903 was ordered on purchase order BC-F903?",
+    "expected_answer": "3",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr03_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr027",
+    "pair_id": "fr03-compare_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Équipements Rhône.",
+    "expected_answer": "Facture : 30 jours ; contrat : 45 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr03_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr028",
+    "pair_id": "fr03-compare_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Équipements Rhône.",
+    "expected_answer": "Invoice: 30 days; agreement: 45 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr03_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr029",
+    "pair_id": "fr03-unanswerable",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Équipements Rhône ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "fr030",
+    "pair_id": "fr03-unanswerable",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the bank account number for Équipements Rhône?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "fr031",
+    "pair_id": "fr04-contract_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Équipements Rhône Services ?",
+    "expected_answer": "60",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr032",
+    "pair_id": "fr04-contract_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Équipements Rhône Services?",
+    "expected_answer": "60",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "fr04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr033",
+    "pair_id": "fr04-invoice_total",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture FAC-F904 ?",
+    "expected_answer": "1262.10",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr04_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr034",
+    "pair_id": "fr04-invoice_total",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the net total of invoice FAC-F904, excluding tax?",
+    "expected_answer": "1262.10",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "fr04_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr035",
+    "pair_id": "fr04-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quelle quantité de RF-904 a été commandée sur le bon de commande BC-F904 ?",
+    "expected_answer": "6",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr04_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr036",
+    "pair_id": "fr04-ordered_quantity",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What quantity of RF-904 was ordered on purchase order BC-F904?",
+    "expected_answer": "6",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "fr04_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "fr037",
+    "pair_id": "fr04-compare_duration",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Équipements Rhône Services.",
+    "expected_answer": "Facture : 60 jours ; contrat : 60 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr04_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr038",
+    "pair_id": "fr04-compare_duration",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Équipements Rhône Services.",
+    "expected_answer": "Invoice: 60 days; agreement: 60 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "fr04_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "fr04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "fr039",
+    "pair_id": "fr04-unanswerable",
+    "document_language": "fr",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Équipements Rhône Services ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "fr040",
+    "pair_id": "fr04-unanswerable",
+    "document_language": "fr",
+    "question_language": "en",
+    "question": "What is the bank account number for Équipements Rhône Services?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  }
+]

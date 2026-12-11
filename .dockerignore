@@ -1,0 +1,15 @@
+.git
+.venv*
+.demo
+.challenge-run
+data
+*.db
+*.sqlite*
+**/__pycache__
+.pytest_cache
+benchmark
+*.json
+.env*
+tests
+docs
+.french-run

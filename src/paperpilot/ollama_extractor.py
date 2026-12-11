@@ -9,6 +9,8 @@ Extract financial document data from OCR text using the required schema.
 Rules:
 - Use only information supported by the text; otherwise return null.
 - Convert dates to YYYY-MM-DD and monetary values to numbers.
+- Recognize French labels (facture, reçu, total HT, TVA, total TTC).
+- French amounts such as 1 250,50 EUR must become 1250.50; preserve identifiers.
 - Preserve document identifiers, including prefixes such as #.
 - Match labelled subtotal, tax, and total values, not line-item prices.
 - Return an ISO currency code only when explicit or clearly indicated by location

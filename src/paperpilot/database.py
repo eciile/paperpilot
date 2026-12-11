@@ -1,12 +1,14 @@
 """Database configuration for PaperPilot."""
 
+import os
+
 from sqlalchemy import Engine, create_engine
 from sqlalchemy.orm import Session, sessionmaker
 
 from paperpilot.models import Base
 from collections.abc import Generator
 
-DATABASE_URL = "sqlite:///./paperpilot.db"
+DATABASE_URL = os.getenv("PAPERPILOT_DATABASE_URL", "sqlite:///./paperpilot.db")
 
 
 def create_database_engine(

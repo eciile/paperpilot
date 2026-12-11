@@ -1,0 +1,42 @@
+{
+  "fr01_invoice.pdf": {
+    "1": "FACTURE\nFournisseur : Atelier de la Loire\nBon de commande : BC-F901\nDevise : EUR\nClient : Laboratoire fictif des achats\nRéférence facture : FAC-F901\nRéférence article : RF-901\nDésignation : Pompe hydraulique\nQuantité : 2\nPrix unitaire HT : 1 250,50 EUR\nRéférence article : AC-901\nDésignation : Joint renforcé\nQuantité : 4\nPrix unitaire HT : 12,25 EUR\nTotal HT : 2 550,00 EUR\nPaiement à 30 jours à compter de la réception de la facture.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr01_order.pdf": {
+    "1": "BON DE COMMANDE\nFournisseur : Atelier de la Loire\nBon de commande : BC-F901\nDevise : EUR\nClient : Laboratoire fictif des achats\nRéférence article : RF-901\nDésignation : Pompe hydraulique\nQuantité : 2\nPrix unitaire HT : 1 250,50 EUR\nRéférence article : AC-901\nDésignation : Joint renforcé\nQuantité : 4\nPrix unitaire HT : 12,25 EUR\nTotal HT : 2 550,00 EUR\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr01_contract.pdf": {
+    "1": "CONTRAT FOURNISSEUR\nFournisseur : Atelier de la Loire\nBon de commande : BC-F901\nDevise : EUR\nClient : Laboratoire fictif des achats\nObjet : fourniture des articles du bon de commande.\nContrôle des marchandises à la livraison.\nAncienne offre : règlement à 10 jours (annulée).\nSeules les conditions signées en page 2 sont applicables.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1",
+    "2": "CONDITIONS DE RÈGLEMENT\nFournisseur : Atelier de la Loire\nRéférence du contrat : CTR-F901\nPaiement à 30 jours à compter de la réception de la facture.\nMode de règlement : virement bancaire.\nToute contestation doit être formulée par écrit.\nDOCUMENT FICTIF - NE PAS PAYER / Page 2"
+  },
+  "fr02_invoice.pdf": {
+    "1": "FACTURE\nFournisseur : Ateliers de Loire Services\nBon de commande : BC-F902\nDevise : EUR\nClient : Laboratoire fictif des achats\nN° de facture : FAC-F902\nRéférence article : RF-902\nDésignation : Capteur de pression\nQuantité : 5\nPrix unitaire HT : 128,40 EUR\nRéférence article : AC-902\nDésignation : Câble blindé\nQuantité : 4\nPrix unitaire HT : 75,50 EUR\nTotal HT : 944,00 EUR\nPaiement à 45 jours à compter de la réception de la facture.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr02_order.pdf": {
+    "1": "BON DE COMMANDE\nFournisseur : Ateliers de Loire Services\nBon de commande : BC-F902\nDevise : EUR\nClient : Laboratoire fictif des achats\nRéférence article : RF-902\nDésignation : Capteur de pression\nQuantité : 4\nPrix unitaire HT : 128,40 EUR\nRéférence article : AC-902\nDésignation : Câble blindé\nQuantité : 4\nPrix unitaire HT : 75,50 EUR\nTotal HT : 815,60 EUR\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr02_contract.pdf": {
+    "1": "CONTRAT FOURNISSEUR\nFournisseur : Ateliers de Loire Services\nBon de commande : BC-F902\nDevise : EUR\nClient : Laboratoire fictif des achats\nObjet : fourniture des articles du bon de commande.\nContrôle des marchandises à la livraison.\nAncienne offre : règlement à 10 jours (annulée).\nSeules les conditions signées en page 2 sont applicables.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1",
+    "2": "CONDITIONS DE RÈGLEMENT\nFournisseur : Ateliers de Loire Services\nRéf. contrat : CTR-F902\nPaiement à 45 jours à compter de la réception de la facture.\nMode de règlement : virement bancaire.\nToute contestation doit être formulée par écrit.\nDOCUMENT FICTIF - NE PAS PAYER / Page 2"
+  },
+  "fr03_invoice.pdf": {
+    "1": "FACTURE\nFournisseur : Équipements Rhône\nBon de commande : BC-F903\nDevise : EUR\nClient : Laboratoire fictif des achats\nRéférence de la facture : FAC-F903\nRéférence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 995,75 EUR\nRéférence article : AC-903\nDésignation : Profilé aluminium\nQuantité : 2,5\nPrix unitaire HT : 14,40 EUR\nTotal HT : 3 023,25 EUR\nPaiement à 30 jours à compter de la réception de la facture.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr03_order.pdf": {
+    "1": "BON DE COMMANDE\nFournisseur : Équipements Rhône\nBon de commande : BC-F903\nDevise : EUR\nClient : Laboratoire fictif des achats\nRéférence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 980,25 EUR\nRéférence article : AC-903\nDésignation : Profilé aluminium\nQuantité : 2,5\nPrix unitaire HT : 14,40 EUR\nTotal HT : 2 976,75 EUR\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr03_contract.pdf": {
+    "1": "CONTRAT DE FOURNITURE\nFournisseur : Équipements Rhône\nBon de commande : BC-F903\nDevise : EUR\nClient : Laboratoire fictif des achats\nObjet : fourniture des articles du bon de commande.\nContrôle des marchandises à la livraison.\nAncienne offre : règlement à 10 jours (annulée).\nSeules les conditions signées en page 2 sont applicables.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1",
+    "2": "CONDITIONS DE RÈGLEMENT\nFournisseur : Équipements Rhône\nN° du contrat : CTR-F903\nPaiement à 45 jours à compter de la réception de la facture.\nMode de règlement : virement bancaire.\nToute contestation doit être formulée par écrit.\nDOCUMENT FICTIF - NE PAS PAYER / Page 2"
+  },
+  "fr04_invoice.pdf": {
+    "1": "FACTURE\nFournisseur : Équipements Rhône Services\nBon de commande : BC-F904\nDevise : €\nClient : Laboratoire fictif des achats\nFacture n° : FAC-F904\nRéférence article : RF-904\nDésignation : Boîtier étanche\nQuantité : 6\nPrix unitaire HT : 210,35 €\nTotal HT : 1 262,10 €\nPaiement à 60 jours.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr04_order.pdf": {
+    "1": "BON DE COMMANDE\nFournisseur : Équipements Rhône Services\nBon de commande : BC-F904\nDevise : €\nClient : Laboratoire fictif des achats\nRéférence article : RF-904\nDésignation : Boîtier étanche\nQuantité : 6\nPrix unitaire HT : 210,35 €\nRéférence article : AC-904\nDésignation : Kit de fixation\nQuantité : 4\nPrix unitaire HT : 45,80 €\nTotal HT : 1 445,30 €\nDOCUMENT FICTIF - NE PAS PAYER / Page 1"
+  },
+  "fr04_contract.pdf": {
+    "1": "CONTRAT FOURNISSEUR\nFournisseur : Équipements Rhône Services\nBon de commande : BC-F904\nDevise : €\nClient : Laboratoire fictif des achats\nObjet : fourniture des articles du bon de commande.\nContrôle des marchandises à la livraison.\nAncienne offre : règlement à 10 jours (annulée).\nSeules les conditions signées en page 2 sont applicables.\nDOCUMENT FICTIF - NE PAS PAYER / Page 1",
+    "2": "CONDITIONS DE RÈGLEMENT\nFournisseur : Équipements Rhône Services\nContrat n° : CTR-F904\nPaiement à 60 jours à compter de la réception de la facture.\nMode de règlement : virement bancaire.\nToute contestation doit être formulée par écrit.\nDOCUMENT FICTIF - NE PAS PAYER / Page 2"
+  }
+}

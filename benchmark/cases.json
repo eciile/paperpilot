@@ -1,0 +1,86 @@
+[
+  {
+    "case": "case01",
+    "invoice": "case01_invoice.pdf",
+    "order": "case01_order.pdf",
+    "contract": "case01_contract.pdf",
+    "expected_line_findings": [],
+    "expected_payment_mismatch": false,
+    "invoice_net": 1000,
+    "order_net": 1000
+  },
+  {
+    "case": "case02",
+    "invoice": "case02_invoice.pdf",
+    "order": "case02_order.pdf",
+    "contract": "case02_contract.pdf",
+    "expected_line_findings": [
+      {
+        "sku": "bor-200",
+        "kind": "unit_price_mismatch"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": 1240,
+    "order_net": 1000
+  },
+  {
+    "case": "case03",
+    "invoice": "case03_invoice.pdf",
+    "order": "case03_order.pdf",
+    "contract": "case03_contract.pdf",
+    "expected_line_findings": [
+      {
+        "sku": "cob-300",
+        "kind": "quantity_mismatch"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": 1200,
+    "order_net": 1000
+  },
+  {
+    "case": "case04",
+    "invoice": "case04_invoice.pdf",
+    "order": "case04_order.pdf",
+    "contract": "case04_contract.pdf",
+    "expected_line_findings": [
+      {
+        "sku": "del-extra",
+        "kind": "invoice_item_not_in_order"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": 1050,
+    "order_net": 1000
+  },
+  {
+    "case": "case05",
+    "invoice": "case05_invoice.pdf",
+    "order": "case05_order.pdf",
+    "contract": "case05_contract.pdf",
+    "expected_line_findings": [],
+    "expected_payment_mismatch": true,
+    "invoice_net": 1000,
+    "order_net": 1000
+  },
+  {
+    "case": "case06",
+    "invoice": "case06_invoice.pdf",
+    "order": "case06_order.pdf",
+    "contract": "case06_contract.pdf",
+    "expected_line_findings": [
+      {
+        "sku": "fjo-600",
+        "kind": "quantity_mismatch"
+      },
+      {
+        "sku": "fjo-600",
+        "kind": "unit_price_mismatch"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": 920,
+    "order_net": 1000
+  }
+]

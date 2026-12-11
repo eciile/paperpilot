@@ -34,3 +34,11 @@ uploads/
 *.db
 *.sqlite
 *.sqlite3
+# Local inference results and sensitive exports
+*-results*.json
+retrieval-k*.json
+.env.local
+.venv*/
+.demo/
+.challenge-run/
+.french-run/

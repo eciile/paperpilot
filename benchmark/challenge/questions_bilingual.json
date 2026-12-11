@@ -1,0 +1,594 @@
+[
+  {
+    "id": "en001",
+    "pair_id": "challenge01-contract_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Northstar Components ?",
+    "expected_answer": "30",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en002",
+    "pair_id": "challenge01-contract_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Northstar Components?",
+    "expected_answer": "30",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en003",
+    "pair_id": "challenge01-invoice_total",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture INV-X801 ?",
+    "expected_answer": "490",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge01_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en004",
+    "pair_id": "challenge01-invoice_total",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the net total of invoice INV-X801, excluding tax?",
+    "expected_answer": "490",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge01_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en005",
+    "pair_id": "challenge01-ordered_quantity",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quelle quantité de NX-801 a été commandée sur le bon de commande PO-X801 ?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge01_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en006",
+    "pair_id": "challenge01-ordered_quantity",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What quantity of NX-801 was ordered on purchase order PO-X801?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge01_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en007",
+    "pair_id": "challenge01-compare_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Northstar Components.",
+    "expected_answer": "Facture : 30 jours ; contrat : 30 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge01_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en008",
+    "pair_id": "challenge01-compare_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Northstar Components.",
+    "expected_answer": "Invoice: 30 days; agreement: 30 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge01_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge01_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en009",
+    "pair_id": "challenge01-unanswerable",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Northstar Components ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "en010",
+    "pair_id": "challenge01-unanswerable",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the bank account number for Northstar Components?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "en011",
+    "pair_id": "challenge02-contract_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Northstar Component Services ?",
+    "expected_answer": "45",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en012",
+    "pair_id": "challenge02-contract_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Northstar Component Services?",
+    "expected_answer": "45",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en013",
+    "pair_id": "challenge02-invoice_total",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture INV-X802 ?",
+    "expected_answer": "650",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge02_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en014",
+    "pair_id": "challenge02-invoice_total",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the net total of invoice INV-X802, excluding tax?",
+    "expected_answer": "650",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge02_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en015",
+    "pair_id": "challenge02-ordered_quantity",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quelle quantité de NX-802 a été commandée sur le bon de commande PO-X802 ?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge02_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en016",
+    "pair_id": "challenge02-ordered_quantity",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What quantity of NX-802 was ordered on purchase order PO-X802?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge02_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en017",
+    "pair_id": "challenge02-compare_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Northstar Component Services.",
+    "expected_answer": "Facture : 45 jours ; contrat : 45 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge02_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en018",
+    "pair_id": "challenge02-compare_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Northstar Component Services.",
+    "expected_answer": "Invoice: 45 days; agreement: 45 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge02_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge02_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en019",
+    "pair_id": "challenge02-unanswerable",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Northstar Component Services ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "en020",
+    "pair_id": "challenge02-unanswerable",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the bank account number for Northstar Component Services?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "en021",
+    "pair_id": "challenge03-contract_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Harbor Instruments ?",
+    "expected_answer": "30",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en022",
+    "pair_id": "challenge03-contract_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Harbor Instruments?",
+    "expected_answer": "30",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en023",
+    "pair_id": "challenge03-invoice_total",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture INV-X803 ?",
+    "expected_answer": "515",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge03_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en024",
+    "pair_id": "challenge03-invoice_total",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the net total of invoice INV-X803, excluding tax?",
+    "expected_answer": "515",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge03_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en025",
+    "pair_id": "challenge03-ordered_quantity",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quelle quantité de NX-803 a été commandée sur le bon de commande PO-X803 ?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge03_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en026",
+    "pair_id": "challenge03-ordered_quantity",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What quantity of NX-803 was ordered on purchase order PO-X803?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge03_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en027",
+    "pair_id": "challenge03-compare_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Harbor Instruments.",
+    "expected_answer": "Facture : 15 jours ; contrat : 30 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge03_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en028",
+    "pair_id": "challenge03-compare_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Harbor Instruments.",
+    "expected_answer": "Invoice: 15 days; agreement: 30 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge03_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge03_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en029",
+    "pair_id": "challenge03-unanswerable",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Harbor Instruments ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "en030",
+    "pair_id": "challenge03-unanswerable",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the bank account number for Harbor Instruments?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "en031",
+    "pair_id": "challenge04-contract_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel délai de paiement prévoit le contrat de Harbor Industrial ?",
+    "expected_answer": "60",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en032",
+    "pair_id": "challenge04-contract_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What payment duration is specified in the supplier agreement for Harbor Industrial?",
+    "expected_answer": "60",
+    "category": "contract_duration",
+    "evidence": [
+      {
+        "filename": "challenge04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en033",
+    "pair_id": "challenge04-invoice_total",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le total hors taxes de la facture INV-X804 ?",
+    "expected_answer": "400",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge04_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en034",
+    "pair_id": "challenge04-invoice_total",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the net total of invoice INV-X804, excluding tax?",
+    "expected_answer": "400",
+    "category": "invoice_total",
+    "evidence": [
+      {
+        "filename": "challenge04_invoice.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en035",
+    "pair_id": "challenge04-ordered_quantity",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quelle quantité de NX-804 a été commandée sur le bon de commande PO-X804 ?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge04_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en036",
+    "pair_id": "challenge04-ordered_quantity",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What quantity of NX-804 was ordered on purchase order PO-X804?",
+    "expected_answer": "5",
+    "category": "ordered_quantity",
+    "evidence": [
+      {
+        "filename": "challenge04_order.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  {
+    "id": "en037",
+    "pair_id": "challenge04-compare_duration",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Compare les délais de paiement indiqués sur la facture et le contrat de Harbor Industrial.",
+    "expected_answer": "Facture : 60 jours ; contrat : 60 jours",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge04_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en038",
+    "pair_id": "challenge04-compare_duration",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "Compare the stated payment durations on the invoice and supplier agreement for Harbor Industrial.",
+    "expected_answer": "Invoice: 60 days; agreement: 60 days",
+    "category": "compare_duration",
+    "evidence": [
+      {
+        "filename": "challenge04_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge04_contract.pdf",
+        "page_number": 2
+      }
+    ]
+  },
+  {
+    "id": "en039",
+    "pair_id": "challenge04-unanswerable",
+    "document_language": "en",
+    "question_language": "fr",
+    "question": "Quel est le numéro de compte bancaire de Harbor Industrial ?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  },
+  {
+    "id": "en040",
+    "pair_id": "challenge04-unanswerable",
+    "document_language": "en",
+    "question_language": "en",
+    "question": "What is the bank account number for Harbor Industrial?",
+    "expected_answer": null,
+    "category": "unanswerable",
+    "evidence": []
+  }
+]

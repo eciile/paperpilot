@@ -1,0 +1,2932 @@
+{
+  "summary": {
+    "cases": 4,
+    "case_matches": 4,
+    "completed_comparisons": 4,
+    "api_errors": 0,
+    "true_positives": 4,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "finding_precision": 1.0,
+    "finding_recall": 1.0,
+    "finding_f1": 1.0,
+    "mean_latency_ms": 26011.963726248723,
+    "field_exact_match": 0.9935897435897436,
+    "absent_field_accuracy": 1.0,
+    "field_checks": 192,
+    "finding_value_accuracy": 1.0,
+    "snapshot_reuses": 0,
+    "snapshot_creations": 12
+  },
+  "workspace": true,
+  "cases": [
+    {
+      "case": "challenge01",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 27209.40317199711,
+      "error": null,
+      "result": {
+        "audit_id": 9,
+        "status": "review_required",
+        "findings": [],
+        "unverified": [],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "30.0",
+          "contract_days": "30.0",
+          "same_duration": true,
+          "sources": [
+            {
+              "document_id": 14,
+              "ocr_result_id": 14,
+              "filename": "challenge01_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Payment due within 30 days of invoice receipt."
+            },
+            {
+              "document_id": 13,
+              "ocr_result_id": 13,
+              "filename": "challenge01_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Payment is due within 30 days of invoice receipt."
+            }
+          ]
+        },
+        "invoice_total": "490.00",
+        "order_total": "490.00",
+        "extractions": [
+          {
+            "document_id": 14,
+            "ocr_result_id": 14,
+            "filename": "challenge01_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "INVOICE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Northstar Components",
+                "value": "Northstar Components"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X801",
+                "value": "PO-X801"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "Invoice reference: INV-X801",
+                "value": "INV-X801"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 490.00",
+                "value": "490.0"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Payment due within 30 days of invoice receipt.",
+                "value": "30.0"
+              },
+              "payment_basis": {
+                "page": 1,
+                "quote": "Payment due within 30 days of invoice receipt.",
+                "value": "invoice receipt"
+              },
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-801",
+                    "value": "NX-801"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 5",
+                    "value": "5.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 80.00",
+                    "value": "80.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-801\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: AX-801",
+                    "value": "AX-801"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Mounting plate",
+                    "value": "Mounting plate"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 2",
+                    "value": "2.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 45.00",
+                    "value": "45.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: AX-801\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 13,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:03:15.448154+00:00"
+          },
+          {
+            "document_id": 15,
+            "ocr_result_id": 15,
+            "filename": "challenge01_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "PURCHASE ORDER"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Northstar Components",
+                "value": "Northstar Components"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X801",
+                "value": "PO-X801"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 490.00",
+                "value": "490.0"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-801",
+                    "value": "NX-801"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 5",
+                    "value": "5.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 80.00",
+                    "value": "80.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-801\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: AX-801",
+                    "value": "AX-801"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Mounting plate",
+                    "value": "Mounting plate"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 2",
+                    "value": "2.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 45.00",
+                    "value": "45.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: AX-801\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 14,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:03:25.550726+00:00"
+          },
+          {
+            "document_id": 13,
+            "ocr_result_id": 13,
+            "filename": "challenge01_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "SUPPLIER AGREEMENT"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Northstar Components",
+                "value": "Northstar Components"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X801",
+                "value": "PO-X801"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "Agreement reference: AGR-X801",
+                "value": "AGR-X801"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Payment is due within 30 days of invoice receipt.",
+                "value": "30.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Payment is due within 30 days of invoice receipt.",
+                "value": "invoice receipt"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Payment method: bank transfer.",
+                "value": "bank transfer"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 15,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:03:30.843593+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "supplier",
+          "expected": "Northstar Components",
+          "actual": "Northstar Components",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "order_reference",
+          "expected": "PO-X801",
+          "actual": "PO-X801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "INV-X801",
+          "actual": "INV-X801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "net_total",
+          "expected": "490",
+          "actual": "490.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "payment_days",
+          "expected": "30",
+          "actual": "30.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": "invoice receipt",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ax-801",
+            "nx-801"
+          ],
+          "actual": [
+            "ax-801",
+            "nx-801"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "NX-801.sku",
+          "expected": "NX-801",
+          "actual": "NX-801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "NX-801.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "NX-801.quantity",
+          "expected": "5",
+          "actual": "5.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "NX-801.unit_price",
+          "expected": "80",
+          "actual": "80.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "AX-801.sku",
+          "expected": "AX-801",
+          "actual": "AX-801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "AX-801.description",
+          "expected": "Mounting plate",
+          "actual": "Mounting plate",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "AX-801.quantity",
+          "expected": "2",
+          "actual": "2.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_invoice.pdf",
+          "field": "AX-801.unit_price",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "supplier",
+          "expected": "Northstar Components",
+          "actual": "Northstar Components",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "order_reference",
+          "expected": "PO-X801",
+          "actual": "PO-X801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "net_total",
+          "expected": "490",
+          "actual": "490.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ax-801",
+            "nx-801"
+          ],
+          "actual": [
+            "ax-801",
+            "nx-801"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "NX-801.sku",
+          "expected": "NX-801",
+          "actual": "NX-801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "NX-801.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "NX-801.quantity",
+          "expected": "5",
+          "actual": "5.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "NX-801.unit_price",
+          "expected": "80",
+          "actual": "80.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "AX-801.sku",
+          "expected": "AX-801",
+          "actual": "AX-801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "AX-801.description",
+          "expected": "Mounting plate",
+          "actual": "Mounting plate",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "AX-801.quantity",
+          "expected": "2",
+          "actual": "2.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_order.pdf",
+          "field": "AX-801.unit_price",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "supplier",
+          "expected": "Northstar Components",
+          "actual": "Northstar Components",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "order_reference",
+          "expected": "PO-X801",
+          "actual": "PO-X801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "AGR-X801",
+          "actual": "AGR-X801",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "payment_days",
+          "expected": "30",
+          "actual": "30.0",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": "invoice receipt",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "payment_method",
+          "expected": "bank transfer",
+          "actual": "bank transfer",
+          "correct": true
+        },
+        {
+          "document": "challenge01_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": []
+    },
+    {
+      "case": "challenge02",
+      "expected": [
+        {
+          "kind": "quantity_mismatch",
+          "sku": "nx-802"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "quantity_mismatch",
+          "sku": "nx-802"
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 26971.804351000173,
+      "error": null,
+      "result": {
+        "audit_id": 10,
+        "status": "review_required",
+        "findings": [
+          {
+            "kind": "quantity_mismatch",
+            "sku": "nx-802",
+            "actual": "7.0",
+            "expected": "5",
+            "sources": [
+              {
+                "document_id": 17,
+                "ocr_result_id": 17,
+                "filename": "challenge02_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-802\nItem: Sensor bracket\nQuantity: 7\nUnit price: EUR 80.00"
+              },
+              {
+                "document_id": 18,
+                "ocr_result_id": 18,
+                "filename": "challenge02_order.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-802\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+              }
+            ]
+          }
+        ],
+        "unverified": [],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "45.0",
+          "contract_days": "45.0",
+          "same_duration": true,
+          "sources": [
+            {
+              "document_id": 17,
+              "ocr_result_id": 17,
+              "filename": "challenge02_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Payment due within 45 days of invoice receipt."
+            },
+            {
+              "document_id": 16,
+              "ocr_result_id": 16,
+              "filename": "challenge02_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Payment is due within 45 days of invoice receipt."
+            }
+          ]
+        },
+        "invoice_total": "650.00",
+        "order_total": "490.0",
+        "extractions": [
+          {
+            "document_id": 17,
+            "ocr_result_id": 17,
+            "filename": "challenge02_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "INVOICE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Northstar Component Services",
+                "value": "Northstar Component Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X802",
+                "value": "PO-X802"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "Invoice reference: INV-X802",
+                "value": "INV-X802"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 650.00",
+                "value": "650.0"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Payment due within 45 days of invoice receipt.",
+                "value": "45.0"
+              },
+              "payment_basis": {
+                "page": 1,
+                "quote": "Payment due within 45 days of invoice receipt.",
+                "value": "invoice receipt"
+              },
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-802",
+                    "value": "NX-802"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 7",
+                    "value": "7.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 80.00",
+                    "value": "80.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-802\nItem: Sensor bracket\nQuantity: 7\nUnit price: EUR 80.00"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: AX-802",
+                    "value": "AX-802"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Mounting plate",
+                    "value": "Mounting plate"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 2",
+                    "value": "2.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 45.00",
+                    "value": "45.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: AX-802\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 16,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:03:42.552303+00:00"
+          },
+          {
+            "document_id": 18,
+            "ocr_result_id": 18,
+            "filename": "challenge02_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "PURCHASE ORDER"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Northstar Component Services",
+                "value": "Northstar Component Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X802",
+                "value": "PO-X802"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 490.00",
+                "value": "490.0"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-802",
+                    "value": "NX-802"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 5",
+                    "value": "5"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 80.00",
+                    "value": "80.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-802\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: AX-802",
+                    "value": "AX-802"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Mounting plate",
+                    "value": "Mounting plate"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 2",
+                    "value": "2"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 45.00",
+                    "value": "45.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: AX-802\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 17,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:03:52.545701+00:00"
+          },
+          {
+            "document_id": 16,
+            "ocr_result_id": 16,
+            "filename": "challenge02_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "SUPPLIER AGREEMENT"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Northstar Component Services",
+                "value": "Northstar Component Services"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X802",
+                "value": "PO-X802"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "Agreement reference: AGR-X802",
+                "value": "AGR-X802"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Payment is due within 45 days of invoice receipt.",
+                "value": "45.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Payment is due within 45 days of invoice receipt.",
+                "value": "invoice receipt"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Payment method: bank transfer.",
+                "value": "bank transfer"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 18,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:03:57.816828+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "supplier",
+          "expected": "Northstar Component Services",
+          "actual": "Northstar Component Services",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "order_reference",
+          "expected": "PO-X802",
+          "actual": "PO-X802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "INV-X802",
+          "actual": "INV-X802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "net_total",
+          "expected": "650",
+          "actual": "650.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "payment_days",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": "invoice receipt",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ax-802",
+            "nx-802"
+          ],
+          "actual": [
+            "ax-802",
+            "nx-802"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "NX-802.sku",
+          "expected": "NX-802",
+          "actual": "NX-802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "NX-802.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "NX-802.quantity",
+          "expected": "7",
+          "actual": "7.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "NX-802.unit_price",
+          "expected": "80",
+          "actual": "80.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "AX-802.sku",
+          "expected": "AX-802",
+          "actual": "AX-802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "AX-802.description",
+          "expected": "Mounting plate",
+          "actual": "Mounting plate",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "AX-802.quantity",
+          "expected": "2",
+          "actual": "2.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_invoice.pdf",
+          "field": "AX-802.unit_price",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "supplier",
+          "expected": "Northstar Component Services",
+          "actual": "Northstar Component Services",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "order_reference",
+          "expected": "PO-X802",
+          "actual": "PO-X802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "net_total",
+          "expected": "490",
+          "actual": "490.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ax-802",
+            "nx-802"
+          ],
+          "actual": [
+            "ax-802",
+            "nx-802"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "NX-802.sku",
+          "expected": "NX-802",
+          "actual": "NX-802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "NX-802.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "NX-802.quantity",
+          "expected": "5",
+          "actual": "5",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "NX-802.unit_price",
+          "expected": "80",
+          "actual": "80.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "AX-802.sku",
+          "expected": "AX-802",
+          "actual": "AX-802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "AX-802.description",
+          "expected": "Mounting plate",
+          "actual": "Mounting plate",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "AX-802.quantity",
+          "expected": "2",
+          "actual": "2",
+          "correct": true
+        },
+        {
+          "document": "challenge02_order.pdf",
+          "field": "AX-802.unit_price",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "supplier",
+          "expected": "Northstar Component Services",
+          "actual": "Northstar Component Services",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "order_reference",
+          "expected": "PO-X802",
+          "actual": "PO-X802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "AGR-X802",
+          "actual": "AGR-X802",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "payment_days",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": "invoice receipt",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "payment_method",
+          "expected": "bank transfer",
+          "actual": "bank transfer",
+          "correct": true
+        },
+        {
+          "document": "challenge02_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": [
+        {
+          "expected": {
+            "kind": "quantity_mismatch",
+            "sku": "nx-802",
+            "actual": "7",
+            "expected": "5"
+          },
+          "actual": {
+            "kind": "quantity_mismatch",
+            "sku": "nx-802",
+            "actual": "7.0",
+            "expected": "5",
+            "sources": [
+              {
+                "document_id": 17,
+                "ocr_result_id": 17,
+                "filename": "challenge02_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-802\nItem: Sensor bracket\nQuantity: 7\nUnit price: EUR 80.00"
+              },
+              {
+                "document_id": 18,
+                "ocr_result_id": 18,
+                "filename": "challenge02_order.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-802\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+              }
+            ]
+          },
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case": "challenge03",
+      "expected": [
+        {
+          "kind": "payment_duration_mismatch",
+          "sku": null
+        },
+        {
+          "kind": "unit_price_mismatch",
+          "sku": "nx-803"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "payment_duration_mismatch",
+          "sku": null
+        },
+        {
+          "kind": "unit_price_mismatch",
+          "sku": "nx-803"
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 26050.684532994637,
+      "error": null,
+      "result": {
+        "audit_id": 11,
+        "status": "review_required",
+        "findings": [
+          {
+            "kind": "unit_price_mismatch",
+            "sku": "nx-803",
+            "actual": "85.00",
+            "expected": "80.0",
+            "sources": [
+              {
+                "document_id": 20,
+                "ocr_result_id": 20,
+                "filename": "challenge03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-803\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 85.00"
+              },
+              {
+                "document_id": 21,
+                "ocr_result_id": 21,
+                "filename": "challenge03_order.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-803\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+              }
+            ]
+          },
+          {
+            "kind": "payment_duration_mismatch",
+            "sku": null,
+            "actual": "15",
+            "expected": "30.0",
+            "sources": [
+              {
+                "document_id": 20,
+                "ocr_result_id": 20,
+                "filename": "challenge03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Payment due within 15 days of invoice receipt."
+              },
+              {
+                "document_id": 19,
+                "ocr_result_id": 19,
+                "filename": "challenge03_contract.pdf",
+                "page_number": 2,
+                "excerpt": "Payment is due within 30 days of invoice receipt."
+              }
+            ]
+          }
+        ],
+        "unverified": [
+          "payment_start_event_unverified_or_different"
+        ],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "15",
+          "contract_days": "30.0",
+          "same_duration": false,
+          "sources": [
+            {
+              "document_id": 20,
+              "ocr_result_id": 20,
+              "filename": "challenge03_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Payment due within 15 days of invoice receipt."
+            },
+            {
+              "document_id": 19,
+              "ocr_result_id": 19,
+              "filename": "challenge03_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Payment is due within 30 days of invoice receipt."
+            }
+          ]
+        },
+        "invoice_total": "515.00",
+        "order_total": "490.00",
+        "extractions": [
+          {
+            "document_id": 20,
+            "ocr_result_id": 20,
+            "filename": "challenge03_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "INVOICE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Harbor Instruments",
+                "value": "Harbor Instruments"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X803",
+                "value": "PO-X803"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "Invoice reference: INV-X803",
+                "value": "INV-X803"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 515.00",
+                "value": "515.00"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Payment due within 15 days of invoice receipt.",
+                "value": "15"
+              },
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-803",
+                    "value": "NX-803"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 5",
+                    "value": "5"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 85.00",
+                    "value": "85.00"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-803\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 85.00"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: AX-803",
+                    "value": "AX-803"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Mounting plate",
+                    "value": "Mounting plate"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 2",
+                    "value": "2"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 45.00",
+                    "value": "45.00"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: AX-803\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 19,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:04:08.791110+00:00"
+          },
+          {
+            "document_id": 21,
+            "ocr_result_id": 21,
+            "filename": "challenge03_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "PURCHASE ORDER"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Harbor Instruments",
+                "value": "Harbor Instruments"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X803",
+                "value": "PO-X803"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 490.00",
+                "value": "490.0"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-803",
+                    "value": "NX-803"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 5",
+                    "value": "5.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 80.00",
+                    "value": "80.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-803\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: AX-803",
+                    "value": "AX-803"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Mounting plate",
+                    "value": "Mounting plate"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 2",
+                    "value": "2.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 45.00",
+                    "value": "45.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: AX-803\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 20,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:04:18.758048+00:00"
+          },
+          {
+            "document_id": 19,
+            "ocr_result_id": 19,
+            "filename": "challenge03_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "SUPPLIER AGREEMENT"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Harbor Instruments",
+                "value": "Harbor Instruments"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X803",
+                "value": "PO-X803"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "Agreement reference: AGR-X803",
+                "value": "AGR-X803"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Payment is due within 30 days of invoice receipt.",
+                "value": "30.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Payment is due within 30 days of invoice receipt.",
+                "value": "invoice receipt"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Payment method: bank transfer.",
+                "value": "bank transfer"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 21,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:04:23.867840+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "supplier",
+          "expected": "Harbor Instruments",
+          "actual": "Harbor Instruments",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "order_reference",
+          "expected": "PO-X803",
+          "actual": "PO-X803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "INV-X803",
+          "actual": "INV-X803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "net_total",
+          "expected": "515",
+          "actual": "515.00",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "payment_days",
+          "expected": "15",
+          "actual": "15",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ax-803",
+            "nx-803"
+          ],
+          "actual": [
+            "ax-803",
+            "nx-803"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "NX-803.sku",
+          "expected": "NX-803",
+          "actual": "NX-803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "NX-803.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "NX-803.quantity",
+          "expected": "5",
+          "actual": "5",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "NX-803.unit_price",
+          "expected": "85",
+          "actual": "85.00",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "AX-803.sku",
+          "expected": "AX-803",
+          "actual": "AX-803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "AX-803.description",
+          "expected": "Mounting plate",
+          "actual": "Mounting plate",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "AX-803.quantity",
+          "expected": "2",
+          "actual": "2",
+          "correct": true
+        },
+        {
+          "document": "challenge03_invoice.pdf",
+          "field": "AX-803.unit_price",
+          "expected": "45",
+          "actual": "45.00",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "supplier",
+          "expected": "Harbor Instruments",
+          "actual": "Harbor Instruments",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "order_reference",
+          "expected": "PO-X803",
+          "actual": "PO-X803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "net_total",
+          "expected": "490",
+          "actual": "490.0",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ax-803",
+            "nx-803"
+          ],
+          "actual": [
+            "ax-803",
+            "nx-803"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "NX-803.sku",
+          "expected": "NX-803",
+          "actual": "NX-803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "NX-803.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "NX-803.quantity",
+          "expected": "5",
+          "actual": "5.0",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "NX-803.unit_price",
+          "expected": "80",
+          "actual": "80.0",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "AX-803.sku",
+          "expected": "AX-803",
+          "actual": "AX-803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "AX-803.description",
+          "expected": "Mounting plate",
+          "actual": "Mounting plate",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "AX-803.quantity",
+          "expected": "2",
+          "actual": "2.0",
+          "correct": true
+        },
+        {
+          "document": "challenge03_order.pdf",
+          "field": "AX-803.unit_price",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "supplier",
+          "expected": "Harbor Instruments",
+          "actual": "Harbor Instruments",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "order_reference",
+          "expected": "PO-X803",
+          "actual": "PO-X803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "AGR-X803",
+          "actual": "AGR-X803",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "payment_days",
+          "expected": "30",
+          "actual": "30.0",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": "invoice receipt",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "payment_method",
+          "expected": "bank transfer",
+          "actual": "bank transfer",
+          "correct": true
+        },
+        {
+          "document": "challenge03_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": [
+        {
+          "expected": {
+            "kind": "unit_price_mismatch",
+            "sku": "nx-803",
+            "actual": "85",
+            "expected": "80"
+          },
+          "actual": {
+            "kind": "unit_price_mismatch",
+            "sku": "nx-803",
+            "actual": "85.00",
+            "expected": "80.0",
+            "sources": [
+              {
+                "document_id": 20,
+                "ocr_result_id": 20,
+                "filename": "challenge03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-803\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 85.00"
+              },
+              {
+                "document_id": 21,
+                "ocr_result_id": 21,
+                "filename": "challenge03_order.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: NX-803\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+              }
+            ]
+          },
+          "correct": true
+        },
+        {
+          "expected": {
+            "kind": "payment_duration_mismatch",
+            "sku": null,
+            "actual": "15",
+            "expected": "30"
+          },
+          "actual": {
+            "kind": "payment_duration_mismatch",
+            "sku": null,
+            "actual": "15",
+            "expected": "30.0",
+            "sources": [
+              {
+                "document_id": 20,
+                "ocr_result_id": 20,
+                "filename": "challenge03_invoice.pdf",
+                "page_number": 1,
+                "excerpt": "Payment due within 15 days of invoice receipt."
+              },
+              {
+                "document_id": 19,
+                "ocr_result_id": 19,
+                "filename": "challenge03_contract.pdf",
+                "page_number": 2,
+                "excerpt": "Payment is due within 30 days of invoice receipt."
+              }
+            ]
+          },
+          "correct": true
+        }
+      ]
+    },
+    {
+      "case": "challenge04",
+      "expected": [
+        {
+          "kind": "order_item_not_in_invoice",
+          "sku": "ax-804"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "order_item_not_in_invoice",
+          "sku": "ax-804"
+        }
+      ],
+      "missing": [],
+      "unexpected": [],
+      "comparisons_completed": true,
+      "totals_correct": true,
+      "totals_evidence_verified": true,
+      "case_correct": true,
+      "latency_ms": 23815.96284900297,
+      "error": null,
+      "result": {
+        "audit_id": 12,
+        "status": "review_required",
+        "findings": [
+          {
+            "kind": "order_item_not_in_invoice",
+            "sku": "ax-804",
+            "actual": null,
+            "expected": "ax-804",
+            "sources": [
+              {
+                "document_id": 24,
+                "ocr_result_id": 24,
+                "filename": "challenge04_order.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: AX-804\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+              }
+            ]
+          }
+        ],
+        "unverified": [],
+        "line_comparison_performed": true,
+        "payment_duration_comparison": {
+          "invoice_days": "60.0",
+          "contract_days": "60.0",
+          "same_duration": true,
+          "sources": [
+            {
+              "document_id": 23,
+              "ocr_result_id": 23,
+              "filename": "challenge04_invoice.pdf",
+              "page_number": 1,
+              "excerpt": "Payment due within 60 days of invoice receipt."
+            },
+            {
+              "document_id": 22,
+              "ocr_result_id": 22,
+              "filename": "challenge04_contract.pdf",
+              "page_number": 2,
+              "excerpt": "Payment is due within 60 days of invoice receipt."
+            }
+          ]
+        },
+        "invoice_total": "400.00",
+        "order_total": "490.00",
+        "extractions": [
+          {
+            "document_id": 23,
+            "ocr_result_id": 23,
+            "filename": "challenge04_invoice.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "invoice",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "INVOICE"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Harbor Industrial",
+                "value": "Harbor Industrial"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X804",
+                "value": "PO-X804"
+              },
+              "invoice_reference": {
+                "page": 1,
+                "quote": "Invoice reference: INV-X804",
+                "value": "INV-X804"
+              },
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 400.00",
+                "value": "400.0"
+              },
+              "payment_days": {
+                "page": 1,
+                "quote": "Payment due within 60 days of invoice receipt.",
+                "value": "60.0"
+              },
+              "payment_basis": {
+                "page": 1,
+                "quote": "Payment due within 60 days of invoice receipt.",
+                "value": "invoice receipt"
+              },
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-804",
+                    "value": "NX-804"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 5",
+                    "value": "5.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 80.00",
+                    "value": "80.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-804\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 22,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:04:32.459812+00:00"
+          },
+          {
+            "document_id": 24,
+            "ocr_result_id": 24,
+            "filename": "challenge04_order.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "purchase_order",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "PURCHASE ORDER"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Harbor Industrial",
+                "value": "Harbor Industrial"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X804",
+                "value": "PO-X804"
+              },
+              "invoice_reference": null,
+              "agreement_reference": null,
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": {
+                "page": 1,
+                "quote": "Net total: EUR 490.00",
+                "value": "490.0"
+              },
+              "payment_days": null,
+              "payment_basis": null,
+              "payment_method": null,
+              "items": [
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: NX-804",
+                    "value": "NX-804"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Sensor bracket",
+                    "value": "Sensor bracket"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 5",
+                    "value": "5.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 80.00",
+                    "value": "80.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: NX-804\nItem: Sensor bracket\nQuantity: 5\nUnit price: EUR 80.00"
+                  }
+                },
+                {
+                  "sku": {
+                    "page": 1,
+                    "quote": "SKU: AX-804",
+                    "value": "AX-804"
+                  },
+                  "description": {
+                    "page": 1,
+                    "quote": "Item: Mounting plate",
+                    "value": "Mounting plate"
+                  },
+                  "quantity": {
+                    "page": 1,
+                    "quote": "Quantity: 2",
+                    "value": "2.0"
+                  },
+                  "unit_price": {
+                    "page": 1,
+                    "quote": "Unit price: EUR 45.00",
+                    "value": "45.0"
+                  },
+                  "evidence": {
+                    "page": 1,
+                    "quote": "SKU: AX-804\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+                  }
+                }
+              ]
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 23,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:04:42.557557+00:00"
+          },
+          {
+            "document_id": 22,
+            "ocr_result_id": 22,
+            "filename": "challenge04_contract.pdf",
+            "schema_version": "1.0",
+            "model": "qwen2.5:7b",
+            "data": {
+              "kind": "supplier_agreement",
+              "kind_evidence": {
+                "page": 1,
+                "quote": "SUPPLIER AGREEMENT"
+              },
+              "supplier": {
+                "page": 1,
+                "quote": "Supplier: Harbor Industrial",
+                "value": "Harbor Industrial"
+              },
+              "order_reference": {
+                "page": 1,
+                "quote": "Purchase order: PO-X804",
+                "value": "PO-X804"
+              },
+              "invoice_reference": null,
+              "agreement_reference": {
+                "page": 2,
+                "quote": "Agreement reference: AGR-X804",
+                "value": "AGR-X804"
+              },
+              "currency": {
+                "page": 1,
+                "quote": "Currency: EUR",
+                "value": "EUR"
+              },
+              "net_total": null,
+              "payment_days": {
+                "page": 2,
+                "quote": "Payment is due within 60 days of invoice receipt.",
+                "value": "60.0"
+              },
+              "payment_basis": {
+                "page": 2,
+                "quote": "Payment is due within 60 days of invoice receipt.",
+                "value": "invoice receipt"
+              },
+              "payment_method": {
+                "page": 2,
+                "quote": "Payment method: bank transfer.",
+                "value": "bank transfer"
+              },
+              "items": []
+            },
+            "status": "unreviewed",
+            "attempts": 1,
+            "validation_errors": [],
+            "normalizations": [],
+            "origin": "model",
+            "snapshot_id": 24,
+            "cached": false,
+            "extractor_version": "0.3.4",
+            "created_at": "2026-12-10T13:04:47.684774+00:00"
+          }
+        ],
+        "limitations": "Provisional findings from unreviewed OCR/LLM values. Quote presence does not prove semantic association or completeness. Payment duration is not a legal deadline comparison."
+      },
+      "field_checks": [
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "supplier",
+          "expected": "Harbor Industrial",
+          "actual": "Harbor Industrial",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "order_reference",
+          "expected": "PO-X804",
+          "actual": "PO-X804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "kind",
+          "expected": "invoice",
+          "actual": "invoice",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "invoice_reference",
+          "expected": "INV-X804",
+          "actual": "INV-X804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "net_total",
+          "expected": "400",
+          "actual": "400.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "payment_days",
+          "expected": "60",
+          "actual": "60.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": "invoice receipt",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "item_skus",
+          "expected": [
+            "nx-804"
+          ],
+          "actual": [
+            "nx-804"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "NX-804.sku",
+          "expected": "NX-804",
+          "actual": "NX-804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "NX-804.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "NX-804.quantity",
+          "expected": "5",
+          "actual": "5.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_invoice.pdf",
+          "field": "NX-804.unit_price",
+          "expected": "80",
+          "actual": "80.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "supplier",
+          "expected": "Harbor Industrial",
+          "actual": "Harbor Industrial",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "order_reference",
+          "expected": "PO-X804",
+          "actual": "PO-X804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "kind",
+          "expected": "purchase_order",
+          "actual": "purchase_order",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "agreement_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "net_total",
+          "expected": "490",
+          "actual": "490.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "payment_days",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "payment_basis",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "payment_method",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "item_skus",
+          "expected": [
+            "ax-804",
+            "nx-804"
+          ],
+          "actual": [
+            "ax-804",
+            "nx-804"
+          ],
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "NX-804.sku",
+          "expected": "NX-804",
+          "actual": "NX-804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "NX-804.description",
+          "expected": "Sensor bracket",
+          "actual": "Sensor bracket",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "NX-804.quantity",
+          "expected": "5",
+          "actual": "5.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "NX-804.unit_price",
+          "expected": "80",
+          "actual": "80.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "AX-804.sku",
+          "expected": "AX-804",
+          "actual": "AX-804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "AX-804.description",
+          "expected": "Mounting plate",
+          "actual": "Mounting plate",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "AX-804.quantity",
+          "expected": "2",
+          "actual": "2.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_order.pdf",
+          "field": "AX-804.unit_price",
+          "expected": "45",
+          "actual": "45.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "supplier",
+          "expected": "Harbor Industrial",
+          "actual": "Harbor Industrial",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "order_reference",
+          "expected": "PO-X804",
+          "actual": "PO-X804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "kind",
+          "expected": "supplier_agreement",
+          "actual": "supplier_agreement",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "invoice_reference",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "agreement_reference",
+          "expected": "AGR-X804",
+          "actual": "AGR-X804",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "net_total",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "payment_days",
+          "expected": "60",
+          "actual": "60.0",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "payment_basis",
+          "expected": "invoice receipt",
+          "actual": "invoice receipt",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "payment_method",
+          "expected": "bank transfer",
+          "actual": "bank transfer",
+          "correct": true
+        },
+        {
+          "document": "challenge04_contract.pdf",
+          "field": "item_skus",
+          "expected": [],
+          "actual": [],
+          "correct": true
+        }
+      ],
+      "finding_value_checks": [
+        {
+          "expected": {
+            "kind": "order_item_not_in_invoice",
+            "sku": "ax-804",
+            "actual": null,
+            "expected": "ax-804"
+          },
+          "actual": {
+            "kind": "order_item_not_in_invoice",
+            "sku": "ax-804",
+            "actual": null,
+            "expected": "ax-804",
+            "sources": [
+              {
+                "document_id": 24,
+                "ocr_result_id": 24,
+                "filename": "challenge04_order.pdf",
+                "page_number": 1,
+                "excerpt": "SKU: AX-804\nItem: Mounting plate\nQuantity: 2\nUnit price: EUR 45.00"
+              }
+            ]
+          },
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

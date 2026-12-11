@@ -35,5 +35,7 @@ jobs:
       - name: Run tests
         run: python -m pytest
 
-      - name: Run tests
-        run: python -m pytest
+      - name: Validate database migrations
+        run: |
+          python -m alembic upgrade head
+          python -m alembic check

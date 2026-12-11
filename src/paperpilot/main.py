@@ -95,7 +95,7 @@ STATIC_DIRECTORY = (
 
 app = FastAPI(
     title="PaperPilot",
-    version="0.1.0",
+    version="0.3.4",
     description=(
         "API for the PaperPilot administrative document assistant."
     ),
@@ -824,3 +824,14 @@ def process_document(
         ocr=ocr_response,
         extraction=extraction_response,
     )
+
+# Optional local document intelligence endpoints.
+from paperpilot.rag_api import router as document_intelligence_router
+app.include_router(document_intelligence_router)
+
+from paperpilot.workspace import router as workspace_router
+app.include_router(workspace_router)
+
+@app.get('/audit-ui', response_class=FileResponse, include_in_schema=False)
+def audit_ui():
+    return FileResponse(STATIC_DIRECTORY / 'audit.html')

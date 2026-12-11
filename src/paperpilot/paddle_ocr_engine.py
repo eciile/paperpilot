@@ -135,7 +135,7 @@ def _extract_lines(
     """Convert PaddleOCR page results into normalized OCR lines."""
     lines: list[OcrLine] = []
 
-    for result in results:
+    for page_number, result in enumerate(results, start=1):
         payload = _get_result_payload(result)
 
         texts = _as_list(
@@ -163,6 +163,7 @@ def _extract_lines(
                 line = OcrLine(
                     text=text,
                     confidence=confidence,
+                    page_number=page_number,
                 )
             except (TypeError, ValueError) as exc:
                 raise OcrEngineError(

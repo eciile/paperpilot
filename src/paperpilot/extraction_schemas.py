@@ -3,11 +3,14 @@
 from datetime import date
 from decimal import Decimal
 from enum import StrEnum
+import re
+from paperpilot.localized_numbers import parse_decimal
 from typing import Annotated, Literal
 from pydantic import (
     BaseModel,
     ConfigDict,
     WithJsonSchema,
+    ValidationInfo,
     field_validator,
 )
 
@@ -100,3 +103,25 @@ class FinancialDocumentExtractionV1(BaseModel):
             )
 
         return normalized
+
+    @field_validator("subtotal", "tax", "total", mode="before")
+    @classmethod
+    def normalize_localized_amount(cls, value: object, info: ValidationInfo) -> object:
+        """Accept unambiguous comma/space formatting, not guessed currency or dates.
+
+        This older schema has no evidence fields, so no document locale is assumed.
+        The procurement adapter performs the stronger evidence-based checks.
+        """
+        if not isinstance(value, str):
+            return value
+        text = value.strip()
+        if not any(c in text for c in (',', ' ', '\u00a0', '\u202f', '€')):
+            return value  # retain legacy canonical decimal handling
+        match = re.fullmatch(r'(?:(?P<prefix>[A-Z]{3}|€)\s*)?(?P<number>-?[0-9][0-9., \u00a0\u202f]*?)(?:\s*(?P<suffix>[A-Z]{3}|€))?', text)
+        if not match:
+            raise ValueError('Unsupported localized amount.')
+        codes = [c for c in (match['prefix'], match['suffix']) if c]
+        if codes and (len(codes) != 1 or ('EUR' if codes[0] == '€' else codes[0]) != info.data.get('currency')):
+            raise ValueError('Amount currency disagrees with or lacks document currency.')
+        number = match['number']
+        return (-1 if number.startswith('-') else 1) * parse_decimal(number.lstrip('-'))

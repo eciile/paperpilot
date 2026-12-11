@@ -1,0 +1,350 @@
+[
+  {
+    "case": "fr01",
+    "invoice": "fr01_invoice.pdf",
+    "order": "fr01_order.pdf",
+    "contract": "fr01_contract.pdf",
+    "expected_line_findings": [],
+    "expected_payment_mismatch": false,
+    "invoice_net": "2550.00",
+    "order_net": "2550.00",
+    "expected_extractions": {
+      "order": {
+        "supplier": "Atelier de la Loire",
+        "order_reference": "BC-F901",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "2550.00",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-901",
+            "description": "Pompe hydraulique",
+            "quantity": "2",
+            "unit_price": "1250.50"
+          },
+          {
+            "sku": "AC-901",
+            "description": "Joint renforcé",
+            "quantity": "4",
+            "unit_price": "12.25"
+          }
+        ]
+      },
+      "invoice": {
+        "supplier": "Atelier de la Loire",
+        "order_reference": "BC-F901",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "FAC-F901",
+        "agreement_reference": null,
+        "net_total": "2550.00",
+        "payment_days": "30",
+        "payment_basis": "réception de la facture",
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-901",
+            "description": "Pompe hydraulique",
+            "quantity": "2",
+            "unit_price": "1250.50"
+          },
+          {
+            "sku": "AC-901",
+            "description": "Joint renforcé",
+            "quantity": "4",
+            "unit_price": "12.25"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Atelier de la Loire",
+        "order_reference": "BC-F901",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "CTR-F901",
+        "net_total": null,
+        "payment_days": "30",
+        "payment_basis": "réception de la facture",
+        "payment_method": "virement bancaire",
+        "items": []
+      }
+    },
+    "expected_finding_values": []
+  },
+  {
+    "case": "fr02",
+    "invoice": "fr02_invoice.pdf",
+    "order": "fr02_order.pdf",
+    "contract": "fr02_contract.pdf",
+    "expected_line_findings": [
+      {
+        "kind": "quantity_mismatch",
+        "sku": "rf-902"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": "944.00",
+    "order_net": "815.60",
+    "expected_extractions": {
+      "order": {
+        "supplier": "Ateliers de Loire Services",
+        "order_reference": "BC-F902",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "815.60",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-902",
+            "description": "Capteur de pression",
+            "quantity": "4",
+            "unit_price": "128.40"
+          },
+          {
+            "sku": "AC-902",
+            "description": "Câble blindé",
+            "quantity": "4",
+            "unit_price": "75.50"
+          }
+        ]
+      },
+      "invoice": {
+        "supplier": "Ateliers de Loire Services",
+        "order_reference": "BC-F902",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "FAC-F902",
+        "agreement_reference": null,
+        "net_total": "944.00",
+        "payment_days": "45",
+        "payment_basis": "réception de la facture",
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-902",
+            "description": "Capteur de pression",
+            "quantity": "5",
+            "unit_price": "128.40"
+          },
+          {
+            "sku": "AC-902",
+            "description": "Câble blindé",
+            "quantity": "4",
+            "unit_price": "75.50"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Ateliers de Loire Services",
+        "order_reference": "BC-F902",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "CTR-F902",
+        "net_total": null,
+        "payment_days": "45",
+        "payment_basis": "réception de la facture",
+        "payment_method": "virement bancaire",
+        "items": []
+      }
+    },
+    "expected_finding_values": [
+      {
+        "kind": "quantity_mismatch",
+        "sku": "rf-902",
+        "actual": "5",
+        "expected": "4"
+      }
+    ]
+  },
+  {
+    "case": "fr03",
+    "invoice": "fr03_invoice.pdf",
+    "order": "fr03_order.pdf",
+    "contract": "fr03_contract.pdf",
+    "expected_line_findings": [
+      {
+        "kind": "unit_price_mismatch",
+        "sku": "rf-903"
+      }
+    ],
+    "expected_payment_mismatch": true,
+    "invoice_net": "3023.250",
+    "order_net": "2976.750",
+    "expected_extractions": {
+      "order": {
+        "supplier": "Équipements Rhône",
+        "order_reference": "BC-F903",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "2976.750",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-903",
+            "description": "Moteur électrique",
+            "quantity": "3",
+            "unit_price": "980.25"
+          },
+          {
+            "sku": "AC-903",
+            "description": "Profilé aluminium",
+            "quantity": "2.5",
+            "unit_price": "14.40"
+          }
+        ]
+      },
+      "invoice": {
+        "supplier": "Équipements Rhône",
+        "order_reference": "BC-F903",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "FAC-F903",
+        "agreement_reference": null,
+        "net_total": "3023.250",
+        "payment_days": "30",
+        "payment_basis": "réception de la facture",
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-903",
+            "description": "Moteur électrique",
+            "quantity": "3",
+            "unit_price": "995.75"
+          },
+          {
+            "sku": "AC-903",
+            "description": "Profilé aluminium",
+            "quantity": "2.5",
+            "unit_price": "14.40"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Équipements Rhône",
+        "order_reference": "BC-F903",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "CTR-F903",
+        "net_total": null,
+        "payment_days": "45",
+        "payment_basis": "réception de la facture",
+        "payment_method": "virement bancaire",
+        "items": []
+      }
+    },
+    "expected_finding_values": [
+      {
+        "kind": "unit_price_mismatch",
+        "sku": "rf-903",
+        "actual": "995.75",
+        "expected": "980.25"
+      },
+      {
+        "kind": "payment_duration_mismatch",
+        "sku": null,
+        "actual": "30",
+        "expected": "45"
+      }
+    ]
+  },
+  {
+    "case": "fr04",
+    "invoice": "fr04_invoice.pdf",
+    "order": "fr04_order.pdf",
+    "contract": "fr04_contract.pdf",
+    "expected_line_findings": [
+      {
+        "kind": "order_item_not_in_invoice",
+        "sku": "ac-904"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": "1262.10",
+    "order_net": "1445.30",
+    "expected_extractions": {
+      "order": {
+        "supplier": "Équipements Rhône Services",
+        "order_reference": "BC-F904",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "1445.30",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-904",
+            "description": "Boîtier étanche",
+            "quantity": "6",
+            "unit_price": "210.35"
+          },
+          {
+            "sku": "AC-904",
+            "description": "Kit de fixation",
+            "quantity": "4",
+            "unit_price": "45.80"
+          }
+        ]
+      },
+      "invoice": {
+        "supplier": "Équipements Rhône Services",
+        "order_reference": "BC-F904",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "FAC-F904",
+        "agreement_reference": null,
+        "net_total": "1262.10",
+        "payment_days": "60",
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "RF-904",
+            "description": "Boîtier étanche",
+            "quantity": "6",
+            "unit_price": "210.35"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Équipements Rhône Services",
+        "order_reference": "BC-F904",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "CTR-F904",
+        "net_total": null,
+        "payment_days": "60",
+        "payment_basis": "réception de la facture",
+        "payment_method": "virement bancaire",
+        "items": []
+      }
+    },
+    "expected_finding_values": [
+      {
+        "kind": "order_item_not_in_invoice",
+        "sku": "ac-904",
+        "actual": null,
+        "expected": "ac-904"
+      }
+    ]
+  }
+]

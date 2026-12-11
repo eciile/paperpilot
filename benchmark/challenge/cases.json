@@ -1,0 +1,350 @@
+[
+  {
+    "case": "challenge01",
+    "invoice": "challenge01_invoice.pdf",
+    "order": "challenge01_order.pdf",
+    "contract": "challenge01_contract.pdf",
+    "expected_line_findings": [],
+    "expected_payment_mismatch": false,
+    "invoice_net": 490,
+    "order_net": 490,
+    "expected_extractions": {
+      "invoice": {
+        "supplier": "Northstar Components",
+        "order_reference": "PO-X801",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "INV-X801",
+        "agreement_reference": null,
+        "net_total": "490",
+        "payment_days": "30",
+        "payment_basis": "invoice receipt",
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-801",
+            "description": "Sensor bracket",
+            "quantity": "5",
+            "unit_price": "80"
+          },
+          {
+            "sku": "AX-801",
+            "description": "Mounting plate",
+            "quantity": "2",
+            "unit_price": "45"
+          }
+        ]
+      },
+      "order": {
+        "supplier": "Northstar Components",
+        "order_reference": "PO-X801",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "490",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-801",
+            "description": "Sensor bracket",
+            "quantity": "5",
+            "unit_price": "80"
+          },
+          {
+            "sku": "AX-801",
+            "description": "Mounting plate",
+            "quantity": "2",
+            "unit_price": "45"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Northstar Components",
+        "order_reference": "PO-X801",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "AGR-X801",
+        "net_total": null,
+        "payment_days": "30",
+        "payment_basis": "invoice receipt",
+        "payment_method": "bank transfer",
+        "items": []
+      }
+    },
+    "expected_finding_values": []
+  },
+  {
+    "case": "challenge02",
+    "invoice": "challenge02_invoice.pdf",
+    "order": "challenge02_order.pdf",
+    "contract": "challenge02_contract.pdf",
+    "expected_line_findings": [
+      {
+        "kind": "quantity_mismatch",
+        "sku": "nx-802"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": 650,
+    "order_net": 490,
+    "expected_extractions": {
+      "invoice": {
+        "supplier": "Northstar Component Services",
+        "order_reference": "PO-X802",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "INV-X802",
+        "agreement_reference": null,
+        "net_total": "650",
+        "payment_days": "45",
+        "payment_basis": "invoice receipt",
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-802",
+            "description": "Sensor bracket",
+            "quantity": "7",
+            "unit_price": "80"
+          },
+          {
+            "sku": "AX-802",
+            "description": "Mounting plate",
+            "quantity": "2",
+            "unit_price": "45"
+          }
+        ]
+      },
+      "order": {
+        "supplier": "Northstar Component Services",
+        "order_reference": "PO-X802",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "490",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-802",
+            "description": "Sensor bracket",
+            "quantity": "5",
+            "unit_price": "80"
+          },
+          {
+            "sku": "AX-802",
+            "description": "Mounting plate",
+            "quantity": "2",
+            "unit_price": "45"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Northstar Component Services",
+        "order_reference": "PO-X802",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "AGR-X802",
+        "net_total": null,
+        "payment_days": "45",
+        "payment_basis": "invoice receipt",
+        "payment_method": "bank transfer",
+        "items": []
+      }
+    },
+    "expected_finding_values": [
+      {
+        "kind": "quantity_mismatch",
+        "sku": "nx-802",
+        "actual": "7",
+        "expected": "5"
+      }
+    ]
+  },
+  {
+    "case": "challenge03",
+    "invoice": "challenge03_invoice.pdf",
+    "order": "challenge03_order.pdf",
+    "contract": "challenge03_contract.pdf",
+    "expected_line_findings": [
+      {
+        "kind": "unit_price_mismatch",
+        "sku": "nx-803"
+      }
+    ],
+    "expected_payment_mismatch": true,
+    "invoice_net": 515,
+    "order_net": 490,
+    "expected_extractions": {
+      "invoice": {
+        "supplier": "Harbor Instruments",
+        "order_reference": "PO-X803",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "INV-X803",
+        "agreement_reference": null,
+        "net_total": "515",
+        "payment_days": "15",
+        "payment_basis": "invoice receipt",
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-803",
+            "description": "Sensor bracket",
+            "quantity": "5",
+            "unit_price": "85"
+          },
+          {
+            "sku": "AX-803",
+            "description": "Mounting plate",
+            "quantity": "2",
+            "unit_price": "45"
+          }
+        ]
+      },
+      "order": {
+        "supplier": "Harbor Instruments",
+        "order_reference": "PO-X803",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "490",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-803",
+            "description": "Sensor bracket",
+            "quantity": "5",
+            "unit_price": "80"
+          },
+          {
+            "sku": "AX-803",
+            "description": "Mounting plate",
+            "quantity": "2",
+            "unit_price": "45"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Harbor Instruments",
+        "order_reference": "PO-X803",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "AGR-X803",
+        "net_total": null,
+        "payment_days": "30",
+        "payment_basis": "invoice receipt",
+        "payment_method": "bank transfer",
+        "items": []
+      }
+    },
+    "expected_finding_values": [
+      {
+        "kind": "unit_price_mismatch",
+        "sku": "nx-803",
+        "actual": "85",
+        "expected": "80"
+      },
+      {
+        "kind": "payment_duration_mismatch",
+        "sku": null,
+        "actual": "15",
+        "expected": "30"
+      }
+    ]
+  },
+  {
+    "case": "challenge04",
+    "invoice": "challenge04_invoice.pdf",
+    "order": "challenge04_order.pdf",
+    "contract": "challenge04_contract.pdf",
+    "expected_line_findings": [
+      {
+        "kind": "order_item_not_in_invoice",
+        "sku": "ax-804"
+      }
+    ],
+    "expected_payment_mismatch": false,
+    "invoice_net": 400,
+    "order_net": 490,
+    "expected_extractions": {
+      "invoice": {
+        "supplier": "Harbor Industrial",
+        "order_reference": "PO-X804",
+        "currency": "EUR",
+        "kind": "invoice",
+        "invoice_reference": "INV-X804",
+        "agreement_reference": null,
+        "net_total": "400",
+        "payment_days": "60",
+        "payment_basis": "invoice receipt",
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-804",
+            "description": "Sensor bracket",
+            "quantity": "5",
+            "unit_price": "80"
+          }
+        ]
+      },
+      "order": {
+        "supplier": "Harbor Industrial",
+        "order_reference": "PO-X804",
+        "currency": "EUR",
+        "kind": "purchase_order",
+        "invoice_reference": null,
+        "agreement_reference": null,
+        "net_total": "490",
+        "payment_days": null,
+        "payment_basis": null,
+        "payment_method": null,
+        "items": [
+          {
+            "sku": "NX-804",
+            "description": "Sensor bracket",
+            "quantity": "5",
+            "unit_price": "80"
+          },
+          {
+            "sku": "AX-804",
+            "description": "Mounting plate",
+            "quantity": "2",
+            "unit_price": "45"
+          }
+        ]
+      },
+      "contract": {
+        "supplier": "Harbor Industrial",
+        "order_reference": "PO-X804",
+        "currency": "EUR",
+        "kind": "supplier_agreement",
+        "invoice_reference": null,
+        "agreement_reference": "AGR-X804",
+        "net_total": null,
+        "payment_days": "60",
+        "payment_basis": "invoice receipt",
+        "payment_method": "bank transfer",
+        "items": []
+      }
+    },
+    "expected_finding_values": [
+      {
+        "kind": "order_item_not_in_invoice",
+        "sku": "ax-804",
+        "actual": null,
+        "expected": "ax-804"
+      }
+    ]
+  }
+]

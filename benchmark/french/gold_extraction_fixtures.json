@@ -1,0 +1,868 @@
+{
+  "fr01_invoice.pdf": {
+    "supplier": {
+      "value": "Atelier de la Loire",
+      "quote": "Fournisseur : Atelier de la Loire",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F901",
+      "quote": "Bon de commande : BC-F901",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "FAC-F901",
+      "quote": "Référence facture : FAC-F901",
+      "page": 1
+    },
+    "agreement_reference": null,
+    "net_total": {
+      "value": "2 550,00 EUR",
+      "quote": "Total HT : 2 550,00 EUR",
+      "page": 1
+    },
+    "payment_days": {
+      "value": "30",
+      "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+      "page": 1
+    },
+    "payment_basis": {
+      "value": "réception de la facture",
+      "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+      "page": 1
+    },
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-901",
+          "quote": "Référence article : RF-901",
+          "page": 1
+        },
+        "description": {
+          "value": "Pompe hydraulique",
+          "quote": "Désignation : Pompe hydraulique",
+          "page": 1
+        },
+        "quantity": {
+          "value": "2",
+          "quote": "Quantité : 2",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "1 250,50 EUR",
+          "quote": "Prix unitaire HT : 1 250,50 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-901\nDésignation : Pompe hydraulique\nQuantité : 2\nPrix unitaire HT : 1 250,50 EUR"
+        }
+      },
+      {
+        "sku": {
+          "value": "AC-901",
+          "quote": "Référence article : AC-901",
+          "page": 1
+        },
+        "description": {
+          "value": "Joint renforcé",
+          "quote": "Désignation : Joint renforcé",
+          "page": 1
+        },
+        "quantity": {
+          "value": "4",
+          "quote": "Quantité : 4",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "12,25 EUR",
+          "quote": "Prix unitaire HT : 12,25 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : AC-901\nDésignation : Joint renforcé\nQuantité : 4\nPrix unitaire HT : 12,25 EUR"
+        }
+      }
+    ],
+    "kind": "invoice"
+  },
+  "fr01_order.pdf": {
+    "supplier": {
+      "value": "Atelier de la Loire",
+      "quote": "Fournisseur : Atelier de la Loire",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F901",
+      "quote": "Bon de commande : BC-F901",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": null,
+    "agreement_reference": null,
+    "net_total": {
+      "value": "2 550,00 EUR",
+      "quote": "Total HT : 2 550,00 EUR",
+      "page": 1
+    },
+    "payment_days": null,
+    "payment_basis": null,
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-901",
+          "quote": "Référence article : RF-901",
+          "page": 1
+        },
+        "description": {
+          "value": "Pompe hydraulique",
+          "quote": "Désignation : Pompe hydraulique",
+          "page": 1
+        },
+        "quantity": {
+          "value": "2",
+          "quote": "Quantité : 2",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "1 250,50 EUR",
+          "quote": "Prix unitaire HT : 1 250,50 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-901\nDésignation : Pompe hydraulique\nQuantité : 2\nPrix unitaire HT : 1 250,50 EUR"
+        }
+      },
+      {
+        "sku": {
+          "value": "AC-901",
+          "quote": "Référence article : AC-901",
+          "page": 1
+        },
+        "description": {
+          "value": "Joint renforcé",
+          "quote": "Désignation : Joint renforcé",
+          "page": 1
+        },
+        "quantity": {
+          "value": "4",
+          "quote": "Quantité : 4",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "12,25 EUR",
+          "quote": "Prix unitaire HT : 12,25 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : AC-901\nDésignation : Joint renforcé\nQuantité : 4\nPrix unitaire HT : 12,25 EUR"
+        }
+      }
+    ],
+    "kind": "purchase_order"
+  },
+  "fr01_contract.pdf": {
+    "supplier": {
+      "value": "Atelier de la Loire",
+      "quote": "Fournisseur : Atelier de la Loire",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F901",
+      "quote": "Bon de commande : BC-F901",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "CTR-F901",
+      "quote": "Référence du contrat : CTR-F901",
+      "page": 2
+    },
+    "agreement_reference": {
+      "value": "CTR-F901",
+      "quote": "Référence du contrat : CTR-F901",
+      "page": 2
+    },
+    "net_total": null,
+    "payment_days": {
+      "value": "30",
+      "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_basis": {
+      "value": "réception de la facture",
+      "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_method": {
+      "value": "virement bancaire",
+      "quote": "Mode de règlement : virement bancaire.",
+      "page": 2
+    },
+    "items": [],
+    "kind": "supplier_agreement"
+  },
+  "fr02_invoice.pdf": {
+    "supplier": {
+      "value": "Ateliers de Loire Services",
+      "quote": "Fournisseur : Ateliers de Loire Services",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F902",
+      "quote": "Bon de commande : BC-F902",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "FAC-F902",
+      "quote": "N° de facture : FAC-F902",
+      "page": 1
+    },
+    "agreement_reference": null,
+    "net_total": {
+      "value": "944,00 EUR",
+      "quote": "Total HT : 944,00 EUR",
+      "page": 1
+    },
+    "payment_days": {
+      "value": "45",
+      "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+      "page": 1
+    },
+    "payment_basis": {
+      "value": "réception de la facture",
+      "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+      "page": 1
+    },
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-902",
+          "quote": "Référence article : RF-902",
+          "page": 1
+        },
+        "description": {
+          "value": "Capteur de pression",
+          "quote": "Désignation : Capteur de pression",
+          "page": 1
+        },
+        "quantity": {
+          "value": "5",
+          "quote": "Quantité : 5",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "128,40 EUR",
+          "quote": "Prix unitaire HT : 128,40 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 5\nPrix unitaire HT : 128,40 EUR"
+        }
+      },
+      {
+        "sku": {
+          "value": "AC-902",
+          "quote": "Référence article : AC-902",
+          "page": 1
+        },
+        "description": {
+          "value": "Câble blindé",
+          "quote": "Désignation : Câble blindé",
+          "page": 1
+        },
+        "quantity": {
+          "value": "4",
+          "quote": "Quantité : 4",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "75,50 EUR",
+          "quote": "Prix unitaire HT : 75,50 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : AC-902\nDésignation : Câble blindé\nQuantité : 4\nPrix unitaire HT : 75,50 EUR"
+        }
+      }
+    ],
+    "kind": "invoice"
+  },
+  "fr02_order.pdf": {
+    "supplier": {
+      "value": "Ateliers de Loire Services",
+      "quote": "Fournisseur : Ateliers de Loire Services",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F902",
+      "quote": "Bon de commande : BC-F902",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": null,
+    "agreement_reference": null,
+    "net_total": {
+      "value": "815,60 EUR",
+      "quote": "Total HT : 815,60 EUR",
+      "page": 1
+    },
+    "payment_days": null,
+    "payment_basis": null,
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-902",
+          "quote": "Référence article : RF-902",
+          "page": 1
+        },
+        "description": {
+          "value": "Capteur de pression",
+          "quote": "Désignation : Capteur de pression",
+          "page": 1
+        },
+        "quantity": {
+          "value": "4",
+          "quote": "Quantité : 4",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "128,40 EUR",
+          "quote": "Prix unitaire HT : 128,40 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-902\nDésignation : Capteur de pression\nQuantité : 4\nPrix unitaire HT : 128,40 EUR"
+        }
+      },
+      {
+        "sku": {
+          "value": "AC-902",
+          "quote": "Référence article : AC-902",
+          "page": 1
+        },
+        "description": {
+          "value": "Câble blindé",
+          "quote": "Désignation : Câble blindé",
+          "page": 1
+        },
+        "quantity": {
+          "value": "4",
+          "quote": "Quantité : 4",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "75,50 EUR",
+          "quote": "Prix unitaire HT : 75,50 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : AC-902\nDésignation : Câble blindé\nQuantité : 4\nPrix unitaire HT : 75,50 EUR"
+        }
+      }
+    ],
+    "kind": "purchase_order"
+  },
+  "fr02_contract.pdf": {
+    "supplier": {
+      "value": "Ateliers de Loire Services",
+      "quote": "Fournisseur : Ateliers de Loire Services",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F902",
+      "quote": "Bon de commande : BC-F902",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "CTR-F902",
+      "quote": "Réf. contrat : CTR-F902",
+      "page": 2
+    },
+    "agreement_reference": {
+      "value": "CTR-F902",
+      "quote": "Réf. contrat : CTR-F902",
+      "page": 2
+    },
+    "net_total": null,
+    "payment_days": {
+      "value": "45",
+      "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_basis": {
+      "value": "réception de la facture",
+      "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_method": {
+      "value": "virement bancaire",
+      "quote": "Mode de règlement : virement bancaire.",
+      "page": 2
+    },
+    "items": [],
+    "kind": "supplier_agreement"
+  },
+  "fr03_invoice.pdf": {
+    "supplier": {
+      "value": "Équipements Rhône",
+      "quote": "Fournisseur : Équipements Rhône",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F903",
+      "quote": "Bon de commande : BC-F903",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "FAC-F903",
+      "quote": "Référence de la facture : FAC-F903",
+      "page": 1
+    },
+    "agreement_reference": null,
+    "net_total": {
+      "value": "3 023,25 EUR",
+      "quote": "Total HT : 3 023,25 EUR",
+      "page": 1
+    },
+    "payment_days": {
+      "value": "30",
+      "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+      "page": 1
+    },
+    "payment_basis": {
+      "value": "réception de la facture",
+      "quote": "Paiement à 30 jours à compter de la réception de la facture.",
+      "page": 1
+    },
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-903",
+          "quote": "Référence article : RF-903",
+          "page": 1
+        },
+        "description": {
+          "value": "Moteur électrique",
+          "quote": "Désignation : Moteur électrique",
+          "page": 1
+        },
+        "quantity": {
+          "value": "3",
+          "quote": "Quantité : 3",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "995,75 EUR",
+          "quote": "Prix unitaire HT : 995,75 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 995,75 EUR"
+        }
+      },
+      {
+        "sku": {
+          "value": "AC-903",
+          "quote": "Référence article : AC-903",
+          "page": 1
+        },
+        "description": {
+          "value": "Profilé aluminium",
+          "quote": "Désignation : Profilé aluminium",
+          "page": 1
+        },
+        "quantity": {
+          "value": "2,5",
+          "quote": "Quantité : 2,5",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "14,40 EUR",
+          "quote": "Prix unitaire HT : 14,40 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : AC-903\nDésignation : Profilé aluminium\nQuantité : 2,5\nPrix unitaire HT : 14,40 EUR"
+        }
+      }
+    ],
+    "kind": "invoice"
+  },
+  "fr03_order.pdf": {
+    "supplier": {
+      "value": "Équipements Rhône",
+      "quote": "Fournisseur : Équipements Rhône",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F903",
+      "quote": "Bon de commande : BC-F903",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": null,
+    "agreement_reference": null,
+    "net_total": {
+      "value": "2 976,75 EUR",
+      "quote": "Total HT : 2 976,75 EUR",
+      "page": 1
+    },
+    "payment_days": null,
+    "payment_basis": null,
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-903",
+          "quote": "Référence article : RF-903",
+          "page": 1
+        },
+        "description": {
+          "value": "Moteur électrique",
+          "quote": "Désignation : Moteur électrique",
+          "page": 1
+        },
+        "quantity": {
+          "value": "3",
+          "quote": "Quantité : 3",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "980,25 EUR",
+          "quote": "Prix unitaire HT : 980,25 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-903\nDésignation : Moteur électrique\nQuantité : 3\nPrix unitaire HT : 980,25 EUR"
+        }
+      },
+      {
+        "sku": {
+          "value": "AC-903",
+          "quote": "Référence article : AC-903",
+          "page": 1
+        },
+        "description": {
+          "value": "Profilé aluminium",
+          "quote": "Désignation : Profilé aluminium",
+          "page": 1
+        },
+        "quantity": {
+          "value": "2,5",
+          "quote": "Quantité : 2,5",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "14,40 EUR",
+          "quote": "Prix unitaire HT : 14,40 EUR",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : AC-903\nDésignation : Profilé aluminium\nQuantité : 2,5\nPrix unitaire HT : 14,40 EUR"
+        }
+      }
+    ],
+    "kind": "purchase_order"
+  },
+  "fr03_contract.pdf": {
+    "supplier": {
+      "value": "Équipements Rhône",
+      "quote": "Fournisseur : Équipements Rhône",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F903",
+      "quote": "Bon de commande : BC-F903",
+      "page": 1
+    },
+    "currency": {
+      "value": "EUR",
+      "quote": "Devise : EUR",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "CTR-F903",
+      "quote": "N° du contrat : CTR-F903",
+      "page": 2
+    },
+    "agreement_reference": {
+      "value": "CTR-F903",
+      "quote": "N° du contrat : CTR-F903",
+      "page": 2
+    },
+    "net_total": null,
+    "payment_days": {
+      "value": "45",
+      "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_basis": {
+      "value": "réception de la facture",
+      "quote": "Paiement à 45 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_method": {
+      "value": "virement bancaire",
+      "quote": "Mode de règlement : virement bancaire.",
+      "page": 2
+    },
+    "items": [],
+    "kind": "supplier_agreement"
+  },
+  "fr04_invoice.pdf": {
+    "supplier": {
+      "value": "Équipements Rhône Services",
+      "quote": "Fournisseur : Équipements Rhône Services",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F904",
+      "quote": "Bon de commande : BC-F904",
+      "page": 1
+    },
+    "currency": {
+      "value": "€",
+      "quote": "Devise : €",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "FAC-F904",
+      "quote": "Facture n° : FAC-F904",
+      "page": 1
+    },
+    "agreement_reference": null,
+    "net_total": {
+      "value": "1 262,10 €",
+      "quote": "Total HT : 1 262,10 €",
+      "page": 1
+    },
+    "payment_days": {
+      "value": "60",
+      "quote": "Paiement à 60 jours.",
+      "page": 1
+    },
+    "payment_basis": null,
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-904",
+          "quote": "Référence article : RF-904",
+          "page": 1
+        },
+        "description": {
+          "value": "Boîtier étanche",
+          "quote": "Désignation : Boîtier étanche",
+          "page": 1
+        },
+        "quantity": {
+          "value": "6",
+          "quote": "Quantité : 6",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "210,35 €",
+          "quote": "Prix unitaire HT : 210,35 €",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-904\nDésignation : Boîtier étanche\nQuantité : 6\nPrix unitaire HT : 210,35 €"
+        }
+      }
+    ],
+    "kind": "invoice"
+  },
+  "fr04_order.pdf": {
+    "supplier": {
+      "value": "Équipements Rhône Services",
+      "quote": "Fournisseur : Équipements Rhône Services",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F904",
+      "quote": "Bon de commande : BC-F904",
+      "page": 1
+    },
+    "currency": {
+      "value": "€",
+      "quote": "Devise : €",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": null,
+    "agreement_reference": null,
+    "net_total": {
+      "value": "1 445,30 €",
+      "quote": "Total HT : 1 445,30 €",
+      "page": 1
+    },
+    "payment_days": null,
+    "payment_basis": null,
+    "payment_method": null,
+    "items": [
+      {
+        "sku": {
+          "value": "RF-904",
+          "quote": "Référence article : RF-904",
+          "page": 1
+        },
+        "description": {
+          "value": "Boîtier étanche",
+          "quote": "Désignation : Boîtier étanche",
+          "page": 1
+        },
+        "quantity": {
+          "value": "6",
+          "quote": "Quantité : 6",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "210,35 €",
+          "quote": "Prix unitaire HT : 210,35 €",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : RF-904\nDésignation : Boîtier étanche\nQuantité : 6\nPrix unitaire HT : 210,35 €"
+        }
+      },
+      {
+        "sku": {
+          "value": "AC-904",
+          "quote": "Référence article : AC-904",
+          "page": 1
+        },
+        "description": {
+          "value": "Kit de fixation",
+          "quote": "Désignation : Kit de fixation",
+          "page": 1
+        },
+        "quantity": {
+          "value": "4",
+          "quote": "Quantité : 4",
+          "page": 1
+        },
+        "unit_price": {
+          "value": "45,80 €",
+          "quote": "Prix unitaire HT : 45,80 €",
+          "page": 1
+        },
+        "evidence": {
+          "page": 1,
+          "quote": "Référence article : AC-904\nDésignation : Kit de fixation\nQuantité : 4\nPrix unitaire HT : 45,80 €"
+        }
+      }
+    ],
+    "kind": "purchase_order"
+  },
+  "fr04_contract.pdf": {
+    "supplier": {
+      "value": "Équipements Rhône Services",
+      "quote": "Fournisseur : Équipements Rhône Services",
+      "page": 1
+    },
+    "order_reference": {
+      "value": "BC-F904",
+      "quote": "Bon de commande : BC-F904",
+      "page": 1
+    },
+    "currency": {
+      "value": "€",
+      "quote": "Devise : €",
+      "page": 1
+    },
+    "kind_evidence": null,
+    "invoice_reference": {
+      "value": "CTR-F904",
+      "quote": "Contrat n° : CTR-F904",
+      "page": 2
+    },
+    "agreement_reference": {
+      "value": "CTR-F904",
+      "quote": "Contrat n° : CTR-F904",
+      "page": 2
+    },
+    "net_total": null,
+    "payment_days": {
+      "value": "60",
+      "quote": "Paiement à 60 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_basis": {
+      "value": "réception de la facture",
+      "quote": "Paiement à 60 jours à compter de la réception de la facture.",
+      "page": 2
+    },
+    "payment_method": {
+      "value": "virement bancaire",
+      "quote": "Mode de règlement : virement bancaire.",
+      "page": 2
+    },
+    "items": [],
+    "kind": "supplier_agreement"
+  }
+}

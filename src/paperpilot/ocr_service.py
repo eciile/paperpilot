@@ -9,6 +9,7 @@ from paperpilot.document_service import get_stored_document_path
 from paperpilot.models import (
     DocumentRecord,
     OcrResult,
+    OcrPage,
     OcrStatus,
     utc_now,
 )
@@ -122,6 +123,12 @@ def process_document_ocr(
         completed_at=utc_now(),
     )
 
+    pages: dict[int, list[str]] = {}
+    for line in output.lines:
+        if line.page_number is not None:
+            pages.setdefault(line.page_number, []).append(line.text.strip())
+    for number, lines in pages.items():
+        session.add(OcrPage(ocr_result_id=result.id, page_number=number, text="\n".join(lines)))
     session.commit()
     session.refresh(result)
 

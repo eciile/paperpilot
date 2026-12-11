@@ -1,0 +1,238 @@
+[
+  {
+    "id": "x001",
+    "question": "Quel délai de paiement prévoit le contrat de Northstar Components ?",
+    "expected_answer": "30",
+    "evidence": [
+      {
+        "filename": "challenge01_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "x002",
+    "question": "What is the net total of INV-X801?",
+    "expected_answer": "490",
+    "evidence": [
+      {
+        "filename": "challenge01_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "x003",
+    "question": "What quantity of NX-801 was ordered on PO-X801?",
+    "expected_answer": "5",
+    "evidence": [
+      {
+        "filename": "challenge01_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "x004",
+    "question": "Compare invoice and agreement payment durations for Northstar Components.",
+    "expected_answer": "30 days; 30 days",
+    "evidence": [
+      {
+        "filename": "challenge01_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge01_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "x005",
+    "question": "What is the bank account number for Northstar Components?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "x006",
+    "question": "Quel délai de paiement prévoit le contrat de Northstar Component Services ?",
+    "expected_answer": "45",
+    "evidence": [
+      {
+        "filename": "challenge02_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "x007",
+    "question": "What is the net total of INV-X802?",
+    "expected_answer": "650",
+    "evidence": [
+      {
+        "filename": "challenge02_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "x008",
+    "question": "What quantity of NX-802 was ordered on PO-X802?",
+    "expected_answer": "5",
+    "evidence": [
+      {
+        "filename": "challenge02_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "x009",
+    "question": "Compare invoice and agreement payment durations for Northstar Component Services.",
+    "expected_answer": "45 days; 45 days",
+    "evidence": [
+      {
+        "filename": "challenge02_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge02_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "x010",
+    "question": "What is the bank account number for Northstar Component Services?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "x011",
+    "question": "Quel délai de paiement prévoit le contrat de Harbor Instruments ?",
+    "expected_answer": "30",
+    "evidence": [
+      {
+        "filename": "challenge03_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "x012",
+    "question": "What is the net total of INV-X803?",
+    "expected_answer": "515",
+    "evidence": [
+      {
+        "filename": "challenge03_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "x013",
+    "question": "What quantity of NX-803 was ordered on PO-X803?",
+    "expected_answer": "5",
+    "evidence": [
+      {
+        "filename": "challenge03_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "x014",
+    "question": "Compare invoice and agreement payment durations for Harbor Instruments.",
+    "expected_answer": "15 days; 30 days",
+    "evidence": [
+      {
+        "filename": "challenge03_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge03_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "x015",
+    "question": "What is the bank account number for Harbor Instruments?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "x016",
+    "question": "Quel délai de paiement prévoit le contrat de Harbor Industrial ?",
+    "expected_answer": "60",
+    "evidence": [
+      {
+        "filename": "challenge04_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "x017",
+    "question": "What is the net total of INV-X804?",
+    "expected_answer": "400",
+    "evidence": [
+      {
+        "filename": "challenge04_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "x018",
+    "question": "What quantity of NX-804 was ordered on PO-X804?",
+    "expected_answer": "5",
+    "evidence": [
+      {
+        "filename": "challenge04_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "x019",
+    "question": "Compare invoice and agreement payment durations for Harbor Industrial.",
+    "expected_answer": "60 days; 60 days",
+    "evidence": [
+      {
+        "filename": "challenge04_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "challenge04_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "x020",
+    "question": "What is the bank account number for Harbor Industrial?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  }
+]

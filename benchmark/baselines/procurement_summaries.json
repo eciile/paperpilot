@@ -1,0 +1,29 @@
+{
+  "provenance": "Reported local terminal summaries from development runs, not full raw procurement results.",
+  "v0.2": {
+    "cases": 6,
+    "case_matches": 0,
+    "completed_comparisons": 0,
+    "api_errors": 6,
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 6,
+    "finding_precision": null,
+    "finding_recall": 0.0,
+    "finding_f1": 0.0,
+    "mean_latency_ms": 17836.946529833313
+  },
+  "v0.2.1": {
+    "cases": 6,
+    "case_matches": 6,
+    "completed_comparisons": 6,
+    "api_errors": 0,
+    "true_positives": 6,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "finding_precision": 1.0,
+    "finding_recall": 1.0,
+    "finding_f1": 1.0,
+    "mean_latency_ms": 20319.90275833338
+  }
+}

@@ -1,0 +1,15 @@
+# Linux host networking: local Ollama remains bound to loopback.
+# For Windows/WSL use the native setup in README instead.
+services:
+  paperpilot:
+    build: .
+    network_mode: host
+    environment:
+      PAPERPILOT_OLLAMA_URL: ${PAPERPILOT_OLLAMA_URL:-http://127.0.0.1:11434}
+      PAPERPILOT_CHAT_MODEL: ${PAPERPILOT_CHAT_MODEL:-qwen2.5:7b}
+      PAPERPILOT_OCR_LANG: ${PAPERPILOT_OCR_LANG:-en}
+      PAPERPILOT_EMBED_MODEL: ${PAPERPILOT_EMBED_MODEL:-bge-m3}
+    volumes:
+      - paperpilot_data:/app/data
+volumes:
+  paperpilot_data:

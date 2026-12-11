@@ -1,408 +1,151 @@
 # PaperPilot
 
-PaperPilot is a privacy-focused API for storing, processing, and extracting
-structured information from administrative documents such as invoices,
-receipts, and utility bills.
+PaperPilot is a local application for extracting information from documents, asking questions about their contents and comparing invoices with purchase orders and supplier agreements.
 
-Documents and their processing results are stored locally. Automated tests use
-isolated databases, temporary storage directories, and fake AI engines, so they
-do not require PaddleOCR, Ollama, or downloaded models.
+The project started as an OCR and structured extraction API. I extended it with RAG and a procurement review workflow to explore how local language models can be used for document processing without relying on them for financial calculations.
 
-## Current capabilities
+## Features
 
-PaperPilot currently supports:
+- PDF and image ingestion, duplicate detection and page-level OCR with PaddleOCR (English and French configuration).
+- RAG with BGE-M3 embeddings, lexical and semantic search, reciprocal rank fusion and source citations. The system can abstain when evidence is insufficient.
+- Structured LLM extraction with Pydantic validation, source quotations, English/French document labels, decimal normalization and corrective retries.
+- Invoice, purchase order and agreement matching using supplier and order references; deterministic checks for quantities, prices, missing or unexpected items and payment durations.
+- A browser workspace with saved extraction snapshots, audit history, source inspection, corrections and review notes.
 
-### Document management
+## Quick demo
 
-- PDF, PNG, and JPEG uploads
-- Maximum upload-size validation
-- File-signature verification
-- SHA-256 document fingerprints
-- Duplicate-document rejection
-- SQLite metadata persistence
-- Safe local storage of original document contents
-- Content-addressed storage paths
-- Paginated document listing
-- Document metadata retrieval by ID
-- Original document downloads
+The demo uses fictional documents and precomputed extraction fixtures, so it does not require OCR or LLM models. Matching, reconciliation and persistence run normally.
 
-### OCR processing
+With Python 3.11 or 3.12 on Linux or WSL2:
 
-- OCR processing for stored PDF, PNG, and JPEG documents
-- PaddleOCR integration through an engine abstraction
-- Persisted OCR text, confidence, status, engine, and processing time
-- Successful and failed OCR attempt history
-- Protection against accidental repeated processing
-- Explicit OCR reprocessing
-- Retrieval of the latest OCR result
-
-### Structured extraction
-
-- Structured extraction from successful OCR text
-- Local Ollama integration through LangChain
-- Versioned and validated Pydantic output
-- Invoice, receipt, utility-bill, and unknown document classification
-- Extraction of supplier, document number, dates, currency, tax, and totals
-- Persisted successful and failed extraction attempts
-- Protection against accidental repeated extraction
-- Explicit re-extraction
-- Retrieval of the latest extraction result
-
-## Requirements
-
-- Python 3.11 or newer
-- Git
-- PaddlePaddle and PaddleOCR for real OCR processing
-- Ollama and a compatible local model for real structured extraction
-
-The standard automated test suite does not require PaddleOCR or Ollama.
-
-## Local development
-
-### 1. Create a virtual environment
-
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
+```bash
+git clone https://github.com/eciile/paperpilot.git
+cd paperpilot
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e .
+bash scripts/run-demo.sh
 ```
 
-### 2. Install development dependencies
+Open [the audit workspace](http://127.0.0.1:8001/audit-ui). For example, the Cobalt Tools invoice contains 12 units while the corresponding purchase order specifies 10. The audit shows the discrepancy and the supporting text from both documents.
 
-```powershell
-py -m pip install --upgrade pip
-py -m pip install -e ".[dev]"
+The demo stores its data separately in `.demo/v0.3.4/`. Previous demo versions and review notes remain on disk.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[PDF / image] --> B[Ingestion and OCR]
+    B --> C[Page chunks and embeddings]
+    C --> D[Lexical / dense / hybrid search]
+    D --> E[Local LLM question answering]
+    E --> F[Answer with sources or abstention]
+    B --> G[Structured extraction per document]
+    G --> H[Normalize and validate evidence]
+    H --> I[(Extraction snapshots)]
+    I --> J[Document matching and reconciliation]
+    J --> K[(Saved audit reports)]
+    K --> L[Human review]
 ```
 
-### 3. Apply database migrations
+The backend uses FastAPI, SQLAlchemy, SQLite and Alembic. PaddleOCR handles text recognition; Qwen2.5 7B and BGE-M3 run locally through Ollama. The original financial extraction adapter uses LangChain, while the RAG and procurement adapters call the Ollama HTTP API directly.
 
-```powershell
-alembic upgrade head
+I kept the retrieval index in SQLite with exact cosine similarity and token-based lexical search because the current collections are small. For procurement checks, documents are extracted independently and compared in Python using `Decimal` rather than asking the LLM to calculate discrepancies. Extraction snapshots are versioned so repeated audits can reuse the same data without running the model again.
+
+## Run with real models
+
+Ubuntu 24.04 / WSL2 is the environment used for local inference experiments. From the repository root:
+
+```bash
+sudo apt update
+sudo apt install -y python3 python3-venv python3-pip build-essential \
+  libgl1 libglib2.0-0t64 libgomp1
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip setuptools wheel
+python -m pip install -e '.[dev,ocr,extraction]'
+python -m pip install paddlepaddle==3.3.1
 ```
 
-### 4. Start the API
+Start Ollama and download the models in the terminal where its CLI is installed:
 
-```powershell
-uvicorn paperpilot.main:app --reload
+```bash
+ollama pull qwen2.5:7b
+ollama pull bge-m3
 ```
 
-The API will be available at:
+Check that Ollama is reachable from the application environment:
 
-```text
-http://127.0.0.1:8000
+```bash
+curl http://127.0.0.1:11434/api/tags
+bash run-local.sh
 ```
 
-Interactive Swagger documentation is available at:
+The startup script runs database migrations and starts the server. Open the [document library](http://127.0.0.1:8000), [audit workspace](http://127.0.0.1:8000/audit-ui) or [API documentation](http://127.0.0.1:8000/docs).
 
-```text
-http://127.0.0.1:8000/docs
+Upload documents, run OCR and procurement extraction, then select an invoice and confirm the suggested related documents. Saved audits retain their original evidence and extraction snapshots. Corrections create new snapshots rather than rewriting previous reports. Documents can also be indexed for RAG queries.
+
+For Windows Ollama with WSL2, mirrored networking was used to make the host service available at localhost. A Linux Docker Compose recipe is also included but has not been tested end to end.
+
+### Configuration
+
+| Variable | Default |
+|---|---|
+| `PAPERPILOT_DATABASE_URL` | `sqlite:///./paperpilot.db` |
+| `PAPERPILOT_STORAGE_DIR` | `data/documents` |
+| `PAPERPILOT_OLLAMA_URL` | `http://127.0.0.1:11434` (startup script) |
+| `PAPERPILOT_CHAT_MODEL` | `qwen2.5:7b` |
+| `PAPERPILOT_EMBED_MODEL` | `bge-m3` |
+| `PAPERPILOT_OCR_LANG` | `en` (`fr` for French configuration) |
+
+### French documents
+
+Set `PAPERPILOT_OCR_LANG=fr` before starting the server. PP-OCRv6 supports English and French; no additional LLM or embedding model is needed. The procurement adapter recognizes French document headings and common labels, normalizes values such as `1 250,50 EUR` to `Decimal("1250.50")`, and preserves the original quotation. Unsupported or ambiguous formats still require review. The interface remains in English.
+
+Changing OCR configuration does not overwrite existing OCR results. Reprocess and reindex a document explicitly if required, or use a fresh evaluation database.
+
+## Evaluation
+
+I used small synthetic English and French procurement datasets to compare retrieval methods and test extraction and reconciliation. The bilingual RAG experiment uses 24 documents and 80 questions (40 paired question meanings), including 16 unanswerable questions.
+
+| Document / question language | Dense MRR@5 | Hybrid MRR@5 | Complete factual answers | Answer language |
+|---|---:|---:|---:|---:|
+| EN-EN | 0.969 | 0.938 | 14/16 | 15/16 |
+| EN-FR | 0.906 | 0.875 | 14/16 | 13/16 |
+| FR-EN | 0.865 | 0.875 | 12/16 | 12/16 |
+| FR-FR | 0.896 | 0.891 | 11/16 | 16/16 |
+
+Hybrid retrieval recovered all annotated evidence at k=5 on these small collections, but the model produced complete, factually correct answers on only 51 of 64 answerable questions under a strict review. All 16 unanswerable questions were correctly rejected. The main errors involved confusing similar suppliers and incomplete comparisons. Numeric-only answers were treated as language-neutral; missing responses were counted as failures.
+
+For procurement, I extract each document independently and compare the structured values in Python. The v0.3.4 live runs gave:
+
+| | English | French |
+|---|---:|---:|
+| Completed cases | 4/4 | 4/4 |
+| Non-null field exact match | 155/156 | 148/155 |
+| Expected findings detected | 4/4 | 4/4 |
+| Unexpected findings | 0 | 0 |
+| Mean first audit request | 26.01 s | 29.92 s |
+
+The seven French exact-match errors are longer versions of the annotated payment-start phrase; the English error is a missing payment-start field. Three audits flagged uncertain or differing payment start events. The results are provisional and require human review.
+
+Reusing the 12 French extraction snapshots reduced mean audit request time from 29.92 s to 10.29 ms without new model calls. Neither timing includes OCR. The earlier English experiment showed a similar effect. These runs used Ollama on Windows and PaperPilot in WSL2 on an RTX 5060 system.
+
+Both corpora informed development, so these results are regression measurements, not estimates of accuracy on unseen real documents. See [bilingual evaluation](docs/FRENCH_EVALUATION.md) for methods, failure analysis and reproduction commands, and [earlier evaluation notes](docs/EVALUATION.md) for the initial English experiments.
+
+## Tests
+
+```bash
+python -m pip install -e '.[dev]'
+python -m pytest -q
+python -m alembic upgrade head
+python -m alembic check
 ```
 
-## Document storage
+The v0.3.4 regression suite passed 235 tests, with two optional integration tests skipped. This includes the English baseline tests, French formatting and OCR evidence checks, source-line selection retries and benchmark API checks with model test doubles. GitHub Actions is configured to run tests and migration checks. Browser verification and the container build are separate checks.
 
-By default, uploaded files are stored under:
+## Limitations
 
-```text
-data/documents/
-```
+This is a single-user local prototype, not an accounting or payment authorization system. Evidence checks cannot guarantee correct semantic attribution or complete extraction. Complex tables, degraded scans, ambiguous references, discounts and repeated SKUs may require manual review. French support covers common standalone headings and explicitly stated amounts; broader multilingual layouts and cross-language payment starting-event equivalence have not been validated. Payment durations are compared separately from their starting events; matching durations do not establish matching due dates.
 
-PaperPilot uses content-addressed paths derived from each document's SHA-256
-fingerprint:
-
-```text
-data/documents/
-└── a4/
-    └── a421...full-sha256-fingerprint....pdf
-```
-
-Client-provided filenames are retained only as metadata and download names. They
-are never used directly as filesystem paths.
-
-For example, a submitted filename such as:
-
-```text
-../../private/invoice.pdf
-```
-
-is normalised to:
-
-```text
-invoice.pdf
-```
-
-The storage directory can be changed with the
-`PAPERPILOT_STORAGE_DIR` environment variable:
-
-```powershell
-$env:PAPERPILOT_STORAGE_DIR = "C:\paperpilot-storage"
-uvicorn paperpilot.main:app --reload
-```
-
-Local database files and uploaded documents are excluded from Git.
-
-## API overview
-### Process a document in one request
-
-Run OCR followed by structured extraction:
-
-```http
-POST /documents/{document_id}/process
-```
-
-PaperPilot reuses existing successful OCR and extraction results, so repeating the
-request does not create unnecessary processing attempts.
-### Service status
-
-```http
-GET /status
-```
-
-### Upload and inspect a document
-
-```http
-POST /documents/inspect
-```
-
-### List stored documents
-
-```http
-GET /documents?offset=0&limit=20
-```
-
-### Retrieve document metadata
-
-```http
-GET /documents/{document_id}
-```
-
-### Download the original document
-
-```http
-GET /documents/{document_id}/download
-```
-
-Possible download responses include:
-
-- `200 OK` — the original document is returned
-- `404 Not Found` — no document metadata exists
-- `410 Gone` — metadata exists, but the stored file is missing
-
-## OCR processing
-
-PaperPilot runs OCR through an internal engine interface. The current real
-implementation uses PaddleOCR.
-
-OCR processing currently runs synchronously. The request remains open until
-processing succeeds or fails.
-
-### Install OCR dependencies
-
-Install a compatible PaddlePaddle runtime for your operating system and
-hardware, then install PaperPilot's optional OCR dependencies:
-
-```powershell
-py -m pip install -e ".[dev,ocr]"
-```
-
-### Run OCR
-
-Upload a document first:
-
-```http
-POST /documents/inspect
-```
-
-Run OCR on the stored document:
-
-```http
-POST /documents/{document_id}/ocr
-```
-
-Explicitly create another OCR attempt:
-
-```http
-POST /documents/{document_id}/ocr?allow_reprocess=true
-```
-
-Retrieve the latest OCR result:
-
-```http
-GET /documents/{document_id}/ocr
-```
-
-An OCR result contains:
-
-- Processing status
-- OCR engine identifier
-- Extracted text
-- Average confidence
-- Processing duration
-- Failure information, when applicable
-- Creation and completion timestamps
-
-## Structured extraction
-
-PaperPilot can convert successful OCR text into validated financial-document
-data.
-
-The version 1 extraction schema supports:
-
-- Document type
-- Supplier or merchant name
-- Document number
-- Issue date
-- Due date
-- Currency
-- Subtotal
-- Tax
-- Total
-
-Missing information is returned as `null`. Unexpected fields and invalid values
-are rejected before the result is persisted.
-
-### Install extraction dependencies
-
-```powershell
-py -m pip install -e ".[dev,extraction]"
-```
-
-Ensure Ollama is running and that the configured model is available locally.
-
-### Run structured extraction
-
-A successful OCR result must exist first:
-
-```http
-POST /documents/{document_id}/ocr
-```
-
-Run extraction:
-
-```http
-POST /documents/{document_id}/extract
-```
-
-Explicitly create another extraction attempt:
-
-```http
-POST /documents/{document_id}/extract?allow_reprocess=true
-```
-
-Retrieve the latest extraction result:
-
-```http
-GET /documents/{document_id}/extraction
-```
-
-## Automated tests
-
-Run the complete test suite:
-
-```powershell
-python -m pytest
-```
-
-Run additional project checks:
-
-```powershell
-alembic check
-git diff --check
-```
-
-Standard tests use:
-
-- An isolated in-memory SQLite database
-- Temporary document storage
-- A fake OCR engine
-- A fake structured extractor
-
-They do not download models or contact Ollama.
-
-## Optional real OCR smoke test
-
-Install the OCR dependencies and set the path to a local PDF or image:
-
-```powershell
-$env:PAPERPILOT_OCR_TEST_FILE = "C:\documents\invoice.png"
-```
-
-Run the smoke test:
-
-```powershell
-python -m pytest `
-  tests/integration/test_paddle_ocr_smoke.py `
-  -v -s
-```
-
-Remove the environment variable afterward:
-
-```powershell
-Remove-Item Env:PAPERPILOT_OCR_TEST_FILE
-```
-
-## Optional real Ollama smoke test
-
-Ensure Ollama is running and the configured model is available.
-
-Set the smoke-test variables:
-
-```powershell
-$env:PAPERPILOT_OLLAMA_SMOKE = "1"
-$env:PAPERPILOT_OLLAMA_MODEL = "qwen2.5:7b"
-```
-
-Run the smoke test:
-
-```powershell
-python -m pytest `
-  tests/integration/test_ollama_extraction_smoke.py `
-  -v -s
-```
-
-Remove the variables afterward:
-
-```powershell
-Remove-Item Env:PAPERPILOT_OLLAMA_SMOKE
-Remove-Item Env:PAPERPILOT_OLLAMA_MODEL
-```
-
-## Database migrations
-
-PaperPilot uses Alembic to manage database schema changes.
-
-Apply all migrations:
-
-```powershell
-alembic upgrade head
-```
-
-Display the current migration:
-
-```powershell
-alembic current
-```
-
-Check whether the SQLAlchemy models require a new migration:
-
-```powershell
-alembic check
-```
-
-## Processing workflow
-
-```text
-Upload document
-    ↓
-Validate type, size, and signature
-    ↓
-Calculate SHA-256 fingerprint
-    ↓
-Store metadata and original file
-    ↓
-Run OCR
-    ↓
-Persist OCR text and processing metadata
-    ↓
-Run structured extraction
-    ↓
-Validate and persist financial document data
-```
+The evaluation uses synthetic documents and a small retrieval index. Real-world accuracy, larger collections and concurrent use have not been evaluated. There is no authentication or production security hardening, so the application should not be exposed publicly.

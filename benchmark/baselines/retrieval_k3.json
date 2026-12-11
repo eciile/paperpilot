@@ -1,0 +1,3103 @@
+{
+  "k": 3,
+  "document_ids": {
+    "case01_contract.pdf": 2,
+    "case01_invoice.pdf": 3,
+    "case01_order.pdf": 4,
+    "case02_contract.pdf": 5,
+    "case02_invoice.pdf": 6,
+    "case02_order.pdf": 7,
+    "case03_contract.pdf": 8,
+    "case03_invoice.pdf": 9,
+    "case03_order.pdf": 10,
+    "case04_contract.pdf": 11,
+    "case04_invoice.pdf": 12,
+    "case04_order.pdf": 13,
+    "case05_contract.pdf": 14,
+    "case05_invoice.pdf": 15,
+    "case05_order.pdf": 16,
+    "case06_contract.pdf": 17,
+    "case06_invoice.pdf": 18,
+    "case06_order.pdf": 19
+  },
+  "summary": {
+    "lexical": {
+      "recall": 0.9166666666666666,
+      "mrr": 0.6333333333333333,
+      "latency_ms": 11.403390033350055
+    },
+    "dense": {
+      "recall": 0.9666666666666667,
+      "mrr": 0.9444444444444444,
+      "latency_ms": 33.1289257333386
+    },
+    "hybrid": {
+      "recall": 1.0,
+      "mrr": 0.8,
+      "latency_ms": 31.880765766709374
+    }
+  },
+  "retrieval": [
+    {
+      "id": "q001",
+      "category": "cross_language",
+      "mode": "lexical",
+      "recall": 0.0,
+      "mrr": 0,
+      "latency_ms": 11.126171999876533,
+      "sources": [
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "e10b4ba8f113d37f961020bb404b7babbfba53b92822f1f78fac14ddb730295e",
+          "document_id": 4,
+          "filename": "case01_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q002",
+      "category": "numeric",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 12.969404000159557,
+      "sources": [
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q003",
+      "category": "exact_reference",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "latency_ms": 12.100934000045527,
+      "sources": [
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "e10b4ba8f113d37f961020bb404b7babbfba53b92822f1f78fac14ddb730295e",
+          "document_id": 4,
+          "filename": "case01_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q004",
+      "category": "semantic",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 11.128544999792211,
+      "sources": [
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q005",
+      "category": "multi_document",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 11.032877000161534,
+      "sources": [
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q006",
+      "category": "cross_language",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "latency_ms": 10.468121000030806,
+      "sources": [
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q007",
+      "category": "numeric",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 10.167174999878625,
+      "sources": [
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q008",
+      "category": "exact_reference",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "latency_ms": 11.067836000165698,
+      "sources": [
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "aec909c63e2f5d7356dfd5119f6b53b2793673334174c0f9a9d3e965ffe47ab5",
+          "document_id": 7,
+          "filename": "case02_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q009",
+      "category": "semantic",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 12.47757700002694,
+      "sources": [
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q010",
+      "category": "multi_document",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 10.48442100000102,
+      "sources": [
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q011",
+      "category": "cross_language",
+      "mode": "lexical",
+      "recall": 0.0,
+      "mrr": 0,
+      "latency_ms": 11.388243000055809,
+      "sources": [
+        {
+          "chunk_id": "71beb2547ba792edc86cfb94b675fbf8410c94bd1470f0bf8952952e3d1ce9c9",
+          "document_id": 10,
+          "filename": "case03_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q012",
+      "category": "numeric",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 10.854475999622082,
+      "sources": [
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q013",
+      "category": "exact_reference",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.00697499987291,
+      "sources": [
+        {
+          "chunk_id": "71beb2547ba792edc86cfb94b675fbf8410c94bd1470f0bf8952952e3d1ce9c9",
+          "document_id": 10,
+          "filename": "case03_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q014",
+      "category": "semantic",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 12.736239999867394,
+      "sources": [
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q015",
+      "category": "multi_document",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 11.294521000309032,
+      "sources": [
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "category": "cross_language",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "latency_ms": 12.257109000074706,
+      "sources": [
+        {
+          "chunk_id": "012c7422c662cfa1081766bc170d646d17e73a7d12d291dfd7404c3cc7a6d5cf",
+          "document_id": 13,
+          "filename": "case04_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "category": "numeric",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.915055999907054,
+      "sources": [
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "category": "exact_reference",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 10.993735000283777,
+      "sources": [
+        {
+          "chunk_id": "012c7422c662cfa1081766bc170d646d17e73a7d12d291dfd7404c3cc7a6d5cf",
+          "document_id": 13,
+          "filename": "case04_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "category": "semantic",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 11.020231999737007,
+      "sources": [
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "012c7422c662cfa1081766bc170d646d17e73a7d12d291dfd7404c3cc7a6d5cf",
+          "document_id": 13,
+          "filename": "case04_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "category": "multi_document",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 12.007134000214137,
+      "sources": [
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "category": "cross_language",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "latency_ms": 10.948593000193796,
+      "sources": [
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q022",
+      "category": "numeric",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.949593999815988,
+      "sources": [
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q023",
+      "category": "exact_reference",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "latency_ms": 11.70233399989229,
+      "sources": [
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "f5861560821f911658115d3756a6b3d7543956cec8a3b2eaa9987721f1ff9e19",
+          "document_id": 16,
+          "filename": "case05_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q024",
+      "category": "semantic",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 11.535964999893622,
+      "sources": [
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q025",
+      "category": "multi_document",
+      "mode": "lexical",
+      "recall": 0.5,
+      "mrr": 0.5,
+      "latency_ms": 11.348783999892476,
+      "sources": [
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q026",
+      "category": "cross_language",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.887913999999,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "4548cc47ecdec9a73e6c7e575bd4af9c9dbe38b5402b1f8cec0aa111122f375e",
+          "document_id": 19,
+          "filename": "case06_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q027",
+      "category": "numeric",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 10.130976000255032,
+      "sources": [
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q028",
+      "category": "exact_reference",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.116654000034032,
+      "sources": [
+        {
+          "chunk_id": "4548cc47ecdec9a73e6c7e575bd4af9c9dbe38b5402b1f8cec0aa111122f375e",
+          "document_id": 19,
+          "filename": "case06_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q029",
+      "category": "semantic",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.182422000274528,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q030",
+      "category": "multi_document",
+      "mode": "lexical",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 11.801682000168512,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q001",
+      "category": "cross_language",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 29.202871000052255,
+      "sources": [
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q002",
+      "category": "numeric",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "latency_ms": 34.024190999843995,
+      "sources": [
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q003",
+      "category": "exact_reference",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 31.584609000219643,
+      "sources": [
+        {
+          "chunk_id": "e10b4ba8f113d37f961020bb404b7babbfba53b92822f1f78fac14ddb730295e",
+          "document_id": 4,
+          "filename": "case01_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q004",
+      "category": "semantic",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 31.443146000128763,
+      "sources": [
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q005",
+      "category": "multi_document",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.67390499988687,
+      "sources": [
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q006",
+      "category": "cross_language",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.139920000237908,
+      "sources": [
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q007",
+      "category": "numeric",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 34.52137300018876,
+      "sources": [
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q008",
+      "category": "exact_reference",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.44914899980722,
+      "sources": [
+        {
+          "chunk_id": "aec909c63e2f5d7356dfd5119f6b53b2793673334174c0f9a9d3e965ffe47ab5",
+          "document_id": 7,
+          "filename": "case02_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q009",
+      "category": "semantic",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 31.583291000060854,
+      "sources": [
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q010",
+      "category": "multi_document",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 34.49717400008012,
+      "sources": [
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q011",
+      "category": "cross_language",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 35.49585400014621,
+      "sources": [
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q012",
+      "category": "numeric",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 35.800051000023814,
+      "sources": [
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q013",
+      "category": "exact_reference",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.27440699968065,
+      "sources": [
+        {
+          "chunk_id": "71beb2547ba792edc86cfb94b675fbf8410c94bd1470f0bf8952952e3d1ce9c9",
+          "document_id": 10,
+          "filename": "case03_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q014",
+      "category": "semantic",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.688530000290484,
+      "sources": [
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q015",
+      "category": "multi_document",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.66527699972721,
+      "sources": [
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "category": "cross_language",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.805489000111265,
+      "sources": [
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "category": "numeric",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 37.155221000375604,
+      "sources": [
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "category": "exact_reference",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 34.26244299998871,
+      "sources": [
+        {
+          "chunk_id": "012c7422c662cfa1081766bc170d646d17e73a7d12d291dfd7404c3cc7a6d5cf",
+          "document_id": 13,
+          "filename": "case04_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "category": "semantic",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.18586299999515,
+      "sources": [
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "category": "multi_document",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 35.84719199989195,
+      "sources": [
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "category": "cross_language",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.90749800003323,
+      "sources": [
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q022",
+      "category": "numeric",
+      "mode": "dense",
+      "recall": 0.0,
+      "mrr": 0,
+      "latency_ms": 34.14118000000599,
+      "sources": [
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q023",
+      "category": "exact_reference",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.400483000150416,
+      "sources": [
+        {
+          "chunk_id": "f5861560821f911658115d3756a6b3d7543956cec8a3b2eaa9987721f1ff9e19",
+          "document_id": 16,
+          "filename": "case05_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q024",
+      "category": "semantic",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 29.00266299957366,
+      "sources": [
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q025",
+      "category": "multi_document",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 35.2567889999591,
+      "sources": [
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q026",
+      "category": "cross_language",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.850998000005347,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q027",
+      "category": "numeric",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.671656000024086,
+      "sources": [
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q028",
+      "category": "exact_reference",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 31.34152599977824,
+      "sources": [
+        {
+          "chunk_id": "4548cc47ecdec9a73e6c7e575bd4af9c9dbe38b5402b1f8cec0aa111122f375e",
+          "document_id": 19,
+          "filename": "case06_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q029",
+      "category": "semantic",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.77570599993851,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q030",
+      "category": "multi_document",
+      "mode": "dense",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 34.21931699995184,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "q001",
+      "category": "cross_language",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 30.59556700009125,
+      "sources": [
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.032018442622950824
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q002",
+      "category": "numeric",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 31.522337999831507,
+      "sources": [
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03177805800756621
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.031754032258064516
+        }
+      ]
+    },
+    {
+      "id": "q003",
+      "category": "exact_reference",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 32.420929000181786,
+      "sources": [
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "e10b4ba8f113d37f961020bb404b7babbfba53b92822f1f78fac14ddb730295e",
+          "document_id": 4,
+          "filename": "case01_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q004",
+      "category": "semantic",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 30.790215999786597,
+      "sources": [
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03125763125763126
+        }
+      ]
+    },
+    {
+      "id": "q005",
+      "category": "multi_document",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 34.68584300026123,
+      "sources": [
+        {
+          "chunk_id": "f7f27e29d638212a9b3b33412edcee769ec98602f07a571fe7f0d6847d7099da",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Aster Office\nAgreement reference: AGR-202601\nPayment is due within 30 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "58981bc167fab76293c6ce47fe06d84453ee3252e990503ce87d85ef7f8a8473",
+          "document_id": 2,
+          "filename": "case01_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03177805800756621
+        }
+      ]
+    },
+    {
+      "id": "q006",
+      "category": "cross_language",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 30.09839300011663,
+      "sources": [
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03225806451612903
+        }
+      ]
+    },
+    {
+      "id": "q007",
+      "category": "numeric",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 34.72069899999042,
+      "sources": [
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03128054740957967
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03128054740957967
+        }
+      ]
+    },
+    {
+      "id": "q008",
+      "category": "exact_reference",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 33.3189120001407,
+      "sources": [
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "aec909c63e2f5d7356dfd5119f6b53b2793673334174c0f9a9d3e965ffe47ab5",
+          "document_id": 7,
+          "filename": "case02_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03225806451612903
+        }
+      ]
+    },
+    {
+      "id": "q009",
+      "category": "semantic",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 30.1962349999485,
+      "sources": [
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.031024531024531024
+        }
+      ]
+    },
+    {
+      "id": "q010",
+      "category": "multi_document",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 29.980350000187173,
+      "sources": [
+        {
+          "chunk_id": "8ab61921cd0242e13fc2815118690ca80713504b735daa1a12ad61c6d77dc974",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Boreal Networks\nAgreement reference: AGR-202602\nPayment is due within 45 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "2b4885d485f961584705e74e6cd2218dbf1160b405b983065bea37aa8287804b",
+          "document_id": 5,
+          "filename": "case02_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q011",
+      "category": "cross_language",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 31.950967000284436,
+      "sources": [
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.032018442622950824
+        },
+        {
+          "chunk_id": "71beb2547ba792edc86cfb94b675fbf8410c94bd1470f0bf8952952e3d1ce9c9",
+          "document_id": 10,
+          "filename": "case03_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03177805800756621
+        }
+      ]
+    },
+    {
+      "id": "q012",
+      "category": "numeric",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 31.56206400035444,
+      "sources": [
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "597ae950fc62ebd7ab16ce80cb8b94a4e26a48da254f4535dec76319debf032e",
+          "document_id": 6,
+          "filename": "case02_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Boreal Networks\nPurchase order: PO-202602\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202602\nSKU: BOR-200\nItem: Network switches\nQuantity: 10\nUnit price: EUR 124.00\nNet total: EUR 1240.00\nPayment due within 45 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03128054740957967
+        }
+      ]
+    },
+    {
+      "id": "q013",
+      "category": "exact_reference",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.741115999717294,
+      "sources": [
+        {
+          "chunk_id": "71beb2547ba792edc86cfb94b675fbf8410c94bd1470f0bf8952952e3d1ce9c9",
+          "document_id": 10,
+          "filename": "case03_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q014",
+      "category": "semantic",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 28.98144000027969,
+      "sources": [
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.030330882352941176
+        }
+      ]
+    },
+    {
+      "id": "q015",
+      "category": "multi_document",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.79977600004713,
+      "sources": [
+        {
+          "chunk_id": "d2e7bda03a3eb09c3e201b47124e70562104dbe0ae61730fa947065bcef6303e",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Cobalt Tools\nAgreement reference: AGR-202603\nPayment is due within 60 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "c4ab53276be934b0eae82bdf7fff9dd33d31eca85c11b4e0f6c0b9fbc7181e02",
+          "document_id": 8,
+          "filename": "case03_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "c9d55a4e1ef9b7a7caaa5440a52206b5eed8dab87faba5366aeb16340d7efea9",
+          "document_id": 9,
+          "filename": "case03_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Cobalt Tools\nPurchase order: PO-202603\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202603\nSKU: COB-300\nItem: Torque wrenches\nQuantity: 12\nUnit price: EUR 100.00\nNet total: EUR 1200.00\nPayment due within 60 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "category": "cross_language",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.453685999873414,
+      "sources": [
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "012c7422c662cfa1081766bc170d646d17e73a7d12d291dfd7404c3cc7a6d5cf",
+          "document_id": 13,
+          "filename": "case04_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032018442622950824
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "category": "numeric",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 33.16137699994215,
+      "sources": [
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.0315136476426799
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "category": "exact_reference",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 31.924948999858316,
+      "sources": [
+        {
+          "chunk_id": "012c7422c662cfa1081766bc170d646d17e73a7d12d291dfd7404c3cc7a6d5cf",
+          "document_id": 13,
+          "filename": "case04_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "category": "semantic",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 29.551340000125492,
+      "sources": [
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "012c7422c662cfa1081766bc170d646d17e73a7d12d291dfd7404c3cc7a6d5cf",
+          "document_id": 13,
+          "filename": "case04_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03149801587301587
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "category": "multi_document",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 36.02547800028333,
+      "sources": [
+        {
+          "chunk_id": "839e0ebbe346a9a04e8468fe345ff6f4ba3edfe1287281a9be3d2c4951b716f3",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Delta Energy\nAgreement reference: AGR-202604\nPayment is due within 20 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "7c1a0f22a409a55106b4a6ccc8eb565cb8103c44c9485a3d66d0e59546e3cc58",
+          "document_id": 11,
+          "filename": "case04_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "category": "cross_language",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 29.939500000182306,
+      "sources": [
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03225806451612903
+        }
+      ]
+    },
+    {
+      "id": "q022",
+      "category": "numeric",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.52675800013094,
+      "sources": [
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032018442622950824
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03177805800756621
+        }
+      ]
+    },
+    {
+      "id": "q023",
+      "category": "exact_reference",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 32.50236599978962,
+      "sources": [
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "f5861560821f911658115d3756a6b3d7543956cec8a3b2eaa9987721f1ff9e19",
+          "document_id": 16,
+          "filename": "case05_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    },
+    {
+      "id": "q024",
+      "category": "semantic",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "latency_ms": 30.302528999982314,
+      "sources": [
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.029957522915269395
+        }
+      ]
+    },
+    {
+      "id": "q025",
+      "category": "multi_document",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.93291499994666,
+      "sources": [
+        {
+          "chunk_id": "a11a6576b1bae7bd2fabbf9c349b6915719c51de219d193ba57964e70c33965d",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Epsilon Lab\nAgreement reference: AGR-202605\nPayment is due within 15 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "a02254ff94796213be750d46b5859f5714294af6e584a7bcf7e960a0eee2a9bd",
+          "document_id": 14,
+          "filename": "case05_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "93f808d88dce0d0b3f89d2ffe9a90f65ca93bf243118fe49f0c4860b8bdc4e73",
+          "document_id": 15,
+          "filename": "case05_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Epsilon Lab\nPurchase order: PO-202605\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202605\nSKU: EPS-500\nItem: Safety sensors\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 10 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.031054405392392875
+        }
+      ]
+    },
+    {
+      "id": "q026",
+      "category": "cross_language",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.215567000141164,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "4548cc47ecdec9a73e6c7e575bd4af9c9dbe38b5402b1f8cec0aa111122f375e",
+          "document_id": 19,
+          "filename": "case06_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.031754032258064516
+        }
+      ]
+    },
+    {
+      "id": "q027",
+      "category": "numeric",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 32.95447799973772,
+      "sources": [
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "44c8cef342f7b138aa20aec487c7851c9c9622b84e72b84e4169c972aa039193",
+          "document_id": 3,
+          "filename": "case01_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Aster Office\nPurchase order: PO-202601\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202601\nSKU: AST-100\nItem: Office chairs\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nPayment due within 30 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "aa8fd1a31f0797bad6c21763d0bc51069b19c13d53a23148bc6a19ee02de4946",
+          "document_id": 12,
+          "filename": "case04_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Delta Energy\nPurchase order: PO-202604\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202604\nSKU: DEL-400\nItem: Power meters\nQuantity: 10\nUnit price: EUR 100.00\nSKU: DEL-EXTRA\nItem: Installation kit\nQuantity: 1\nUnit price: EUR 50.00\nNet total: EUR 1050.00\nPayment due within 20 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.0315136476426799
+        }
+      ]
+    },
+    {
+      "id": "q028",
+      "category": "exact_reference",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 38.43490899998869,
+      "sources": [
+        {
+          "chunk_id": "4548cc47ecdec9a73e6c7e575bd4af9c9dbe38b5402b1f8cec0aa111122f375e",
+          "document_id": 19,
+          "filename": "case06_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "id": "q029",
+      "category": "semantic",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.675811000037356,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "4548cc47ecdec9a73e6c7e575bd4af9c9dbe38b5402b1f8cec0aa111122f375e",
+          "document_id": 19,
+          "filename": "case06_order.pdf",
+          "page_number": 1,
+          "excerpt": "PURCHASE ORDER\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 10\nUnit price: EUR 100.00\nNet total: EUR 1000.00\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03125
+        }
+      ]
+    },
+    {
+      "id": "q030",
+      "category": "multi_document",
+      "mode": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "latency_ms": 30.456465000042954,
+      "sources": [
+        {
+          "chunk_id": "2fb6571a686b5dc1442f0f42b572916555ee3a9d43f560f467cfc482f277e0a6",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 2,
+          "excerpt": "PAYMENT CONDITIONS\nSupplier: Fjord Systems\nAgreement reference: AGR-202606\nPayment is due within 90 days of invoice receipt.\nPayment method: bank transfer.\nDisputes must be reported in writing.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 2",
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "5523c2e29b3aec213786bd6329efd8a5e8d0cdc45cf67fc6a3450526762868b2",
+          "document_id": 17,
+          "filename": "case06_contract.pdf",
+          "page_number": 1,
+          "excerpt": "SUPPLIER AGREEMENT\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nScope: supply of goods described in the purchase order.\nDelivery: goods must be inspected on arrival.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "c1b3de856b942fc309e5420980425220c30465688bc2aacc64ef219999a2dd0f",
+          "document_id": 18,
+          "filename": "case06_invoice.pdf",
+          "page_number": 1,
+          "excerpt": "INVOICE\nSupplier: Fjord Systems\nPurchase order: PO-202606\nBuyer: Synthetic Procurement Lab\nCurrency: EUR\nInvoice reference: INV-202606\nSKU: FJO-600\nItem: Cable assemblies\nQuantity: 8\nUnit price: EUR 115.00\nNet total: EUR 920.00\nPayment due within 90 days.\nSYNTHETIC TEST DOCUMENT - NOT FOR PAYMENT\nPage 1",
+          "score": 0.03200204813108039
+        }
+      ]
+    }
+  ],
+  "answers": []
+}

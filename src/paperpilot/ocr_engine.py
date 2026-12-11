@@ -16,6 +16,7 @@ class OcrLine:
 
     text: str
     confidence: float
+    page_number: int | None = None
 
     def __post_init__(self) -> None:
         """Validate OCR line values."""

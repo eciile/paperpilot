@@ -226,3 +226,48 @@ class ExtractionResult(Base):
         DateTime(timezone=True),
         nullable=True,
     )
+
+class OcrPage(Base):
+    """Page provenance for newly processed OCR results."""
+    __tablename__ = "ocr_pages"
+    ocr_result_id: Mapped[int] = mapped_column(ForeignKey("ocr_results.id", ondelete="CASCADE"), primary_key=True)
+    page_number: Mapped[int] = mapped_column(primary_key=True)
+    text: Mapped[str] = mapped_column(Text)
+
+
+class SearchChunk(Base):
+    """Small local vector index; SQL transaction publishes a complete index."""
+    __tablename__ = "search_chunks"
+    id: Mapped[str] = mapped_column(String(160), primary_key=True)
+    ocr_result_id: Mapped[int] = mapped_column(ForeignKey("ocr_results.id", ondelete="CASCADE"), index=True)
+    model: Mapped[str] = mapped_column(String(100))
+    page_number: Mapped[int | None]
+    text: Mapped[str] = mapped_column(Text)
+    embedding: Mapped[list[float]] = mapped_column(JSON)
+
+
+class ProcurementSnapshot(Base):
+    __tablename__ = 'procurement_snapshots'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    document_id: Mapped[int] = mapped_column(ForeignKey('documents.id'), index=True)
+    ocr_result_id: Mapped[int] = mapped_column(ForeignKey('ocr_results.id'))
+    model: Mapped[str] = mapped_column(String(200))
+    version: Mapped[str] = mapped_column(String(30))
+    payload: Mapped[dict] = mapped_column(JSON)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+
+class AuditSnapshot(Base):
+    __tablename__ = 'audit_snapshots'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    payload: Mapped[dict] = mapped_column(JSON)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+
+class AuditReview(Base):
+    __tablename__ = 'audit_reviews'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    audit_id: Mapped[int] = mapped_column(ForeignKey('audit_snapshots.id'), index=True)
+    decision: Mapped[str] = mapped_column(String(30))
+    note: Mapped[str] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)

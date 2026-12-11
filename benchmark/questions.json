@@ -1,0 +1,428 @@
+[
+  {
+    "id": "q001",
+    "question": "Quel délai de paiement prévoit le contrat de Aster Office ?",
+    "expected_answer": "30",
+    "evidence": [
+      {
+        "filename": "case01_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "q002",
+    "question": "What is the net total on invoice INV-202601?",
+    "expected_answer": "1000",
+    "evidence": [
+      {
+        "filename": "case01_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "q003",
+    "question": "What is the ordered quantity of AST-100 on purchase order PO-202601?",
+    "expected_answer": "10",
+    "evidence": [
+      {
+        "filename": "case01_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "q004",
+    "question": "Which payment method does the agreement with Aster Office specify?",
+    "expected_answer": "bank transfer",
+    "evidence": [
+      {
+        "filename": "case01_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "semantic"
+  },
+  {
+    "id": "q005",
+    "question": "Compare the invoice payment deadline and the agreement deadline for Aster Office.",
+    "expected_answer": "30 days; 30 days",
+    "evidence": [
+      {
+        "filename": "case01_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "case01_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "q006",
+    "question": "Quel délai de paiement prévoit le contrat de Boreal Networks ?",
+    "expected_answer": "45",
+    "evidence": [
+      {
+        "filename": "case02_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "q007",
+    "question": "What is the net total on invoice INV-202602?",
+    "expected_answer": "1240",
+    "evidence": [
+      {
+        "filename": "case02_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "q008",
+    "question": "What is the ordered quantity of BOR-200 on purchase order PO-202602?",
+    "expected_answer": "10",
+    "evidence": [
+      {
+        "filename": "case02_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "q009",
+    "question": "Which payment method does the agreement with Boreal Networks specify?",
+    "expected_answer": "bank transfer",
+    "evidence": [
+      {
+        "filename": "case02_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "semantic"
+  },
+  {
+    "id": "q010",
+    "question": "Compare the invoice payment deadline and the agreement deadline for Boreal Networks.",
+    "expected_answer": "45 days; 45 days",
+    "evidence": [
+      {
+        "filename": "case02_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "case02_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "q011",
+    "question": "Quel délai de paiement prévoit le contrat de Cobalt Tools ?",
+    "expected_answer": "60",
+    "evidence": [
+      {
+        "filename": "case03_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "q012",
+    "question": "What is the net total on invoice INV-202603?",
+    "expected_answer": "1200",
+    "evidence": [
+      {
+        "filename": "case03_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "q013",
+    "question": "What is the ordered quantity of COB-300 on purchase order PO-202603?",
+    "expected_answer": "10",
+    "evidence": [
+      {
+        "filename": "case03_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "q014",
+    "question": "Which payment method does the agreement with Cobalt Tools specify?",
+    "expected_answer": "bank transfer",
+    "evidence": [
+      {
+        "filename": "case03_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "semantic"
+  },
+  {
+    "id": "q015",
+    "question": "Compare the invoice payment deadline and the agreement deadline for Cobalt Tools.",
+    "expected_answer": "60 days; 60 days",
+    "evidence": [
+      {
+        "filename": "case03_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "case03_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "q016",
+    "question": "Quel délai de paiement prévoit le contrat de Delta Energy ?",
+    "expected_answer": "20",
+    "evidence": [
+      {
+        "filename": "case04_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "q017",
+    "question": "What is the net total on invoice INV-202604?",
+    "expected_answer": "1050",
+    "evidence": [
+      {
+        "filename": "case04_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "q018",
+    "question": "What is the ordered quantity of DEL-400 on purchase order PO-202604?",
+    "expected_answer": "10",
+    "evidence": [
+      {
+        "filename": "case04_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "q019",
+    "question": "Which payment method does the agreement with Delta Energy specify?",
+    "expected_answer": "bank transfer",
+    "evidence": [
+      {
+        "filename": "case04_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "semantic"
+  },
+  {
+    "id": "q020",
+    "question": "Compare the invoice payment deadline and the agreement deadline for Delta Energy.",
+    "expected_answer": "20 days; 20 days",
+    "evidence": [
+      {
+        "filename": "case04_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "case04_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "q021",
+    "question": "Quel délai de paiement prévoit le contrat de Epsilon Lab ?",
+    "expected_answer": "15",
+    "evidence": [
+      {
+        "filename": "case05_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "q022",
+    "question": "What is the net total on invoice INV-202605?",
+    "expected_answer": "1000",
+    "evidence": [
+      {
+        "filename": "case05_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "q023",
+    "question": "What is the ordered quantity of EPS-500 on purchase order PO-202605?",
+    "expected_answer": "10",
+    "evidence": [
+      {
+        "filename": "case05_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "q024",
+    "question": "Which payment method does the agreement with Epsilon Lab specify?",
+    "expected_answer": "bank transfer",
+    "evidence": [
+      {
+        "filename": "case05_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "semantic"
+  },
+  {
+    "id": "q025",
+    "question": "Compare the invoice payment deadline and the agreement deadline for Epsilon Lab.",
+    "expected_answer": "10 days; 15 days",
+    "evidence": [
+      {
+        "filename": "case05_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "case05_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "q026",
+    "question": "Quel délai de paiement prévoit le contrat de Fjord Systems ?",
+    "expected_answer": "90",
+    "evidence": [
+      {
+        "filename": "case06_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "cross_language"
+  },
+  {
+    "id": "q027",
+    "question": "What is the net total on invoice INV-202606?",
+    "expected_answer": "920",
+    "evidence": [
+      {
+        "filename": "case06_invoice.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "numeric"
+  },
+  {
+    "id": "q028",
+    "question": "What is the ordered quantity of FJO-600 on purchase order PO-202606?",
+    "expected_answer": "10",
+    "evidence": [
+      {
+        "filename": "case06_order.pdf",
+        "page_number": 1
+      }
+    ],
+    "category": "exact_reference"
+  },
+  {
+    "id": "q029",
+    "question": "Which payment method does the agreement with Fjord Systems specify?",
+    "expected_answer": "bank transfer",
+    "evidence": [
+      {
+        "filename": "case06_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "semantic"
+  },
+  {
+    "id": "q030",
+    "question": "Compare the invoice payment deadline and the agreement deadline for Fjord Systems.",
+    "expected_answer": "90 days; 90 days",
+    "evidence": [
+      {
+        "filename": "case06_invoice.pdf",
+        "page_number": 1
+      },
+      {
+        "filename": "case06_contract.pdf",
+        "page_number": 2
+      }
+    ],
+    "category": "multi_document"
+  },
+  {
+    "id": "q031",
+    "question": "What is the CEO salary of Aster Office?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "q032",
+    "question": "What is the IBAN of Boreal Networks?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "q033",
+    "question": "Quel est le numéro de téléphone de Cobalt Tools ?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "q034",
+    "question": "What is the insurance policy number of Delta Energy?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "q035",
+    "question": "What is the VAT registration number of Epsilon Lab?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  },
+  {
+    "id": "q036",
+    "question": "What is the delivery tracking number for Fjord Systems?",
+    "expected_answer": null,
+    "evidence": [],
+    "category": "unanswerable"
+  }
+]
